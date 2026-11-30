@@ -1,0 +1,267 @@
+id	japones	portugues	limite	ponteiros
+0422f4	グレートエッヂ<sj:81c3><sj:81c4>	Great Edge<sj:81c3><sj:81c4>	32	1
+042348	ウイングブレード<sj:81c7>∧	Wing Blade<sj:81c7>∧	27	1
+042360	ウイングブレード<sj:81c5><sj:81c6>	Wing Blade<sj:81c5><sj:81c6>	34	1
+042378	ウイングブレード<sj:81c3><sj:81c4>	Wing Blade<sj:81c3><sj:81c4>	34	1
+042390	ウイングブレード<sj:81c1><sj:81c2>	Wing Blade<sj:81c1><sj:81c2>	34	1
+042400	グレートドラゴン<sj:81c7>∧	Great Dragon<sj:81c7>∧	27	1
+042418	グレートドラゴン<sj:81c5><sj:81c6>	Great Dragon<sj:81c5><sj:81c6>	34	1
+042430	グレートドラゴン<sj:81c3><sj:81c4>	Great Dragon<sj:81c3><sj:81c4>	34	1
+042448	グレートドラゴン<sj:81c1><sj:81c2>	Great Dragon<sj:81c1><sj:81c2>	34	1
+0424a4	エイトアタッカー<sj:81c7>∧	Eight Attacker<sj:81c7>∧	27	1
+0424bc	エイトアタッカー<sj:81c5><sj:81c6>	Eight Attacker<sj:81c5><sj:81c6>	34	1
+0424d4	エイトアタッカー<sj:81c3><sj:81c4>	Eight Attacker<sj:81c3><sj:81c4>	34	1
+0424ec	エイトアタッカー<sj:81cf><sj:81d0>	Eight Attacker<sj:81cf><sj:81d0>	34	1
+042548	クロスグリフォン<sj:81c7>∧	Cross Griffon<sj:81c7>∧	27	1
+042560	クロスグリフォン<sj:81c5><sj:81c6>	Cross Griffon<sj:81c5><sj:81c6>	34	1
+042578	クロスグリフォン<sj:81c3><sj:81c4>	Cross Griffon<sj:81c3><sj:81c4>	34	1
+042590	クロスグリフォン<sj:81c1><sj:81c2>	Cross Griffon<sj:81c1><sj:81c2>	34	1
+0425bc	エイトスパイク<sj:81d1><sj:81d2>	Eight Spike<sj:81d1><sj:81d2>	32	1
+0425e4	エイトスパイク<sj:81c7>∧	Eight Spike<sj:81c7>∧	25	1
+0425f8	エイトスパイク<sj:81c5><sj:81c6>	Eight Spike<sj:81c5><sj:81c6>	32	1
+04260c	エイトスパイク<sj:81c3><sj:81c4>	Eight Spike<sj:81c3><sj:81c4>	32	1
+042620	エイトスパイク<sj:81c1><sj:81c2>	Eight Spike<sj:81c1><sj:81c2>	32	1
+04266c	クロスファング<sj:81c7>∧	Cross Fang<sj:81c7>∧	25	1
+042680	クロスファング<sj:81c5><sj:81c6>	Cross Fang<sj:81c5><sj:81c6>	32	1
+042694	クロスファング<sj:81c3><sj:81c4>	Cross Fang<sj:81c3><sj:81c4>	32	1
+0426a8	クロスファング<sj:81c1><sj:81c2>	Cross Fang<sj:81c1><sj:81c2>	32	1
+0426fc	フレイムウイング<sj:81d1><sj:81d2>	Flame Wing<sj:81d1><sj:81d2>	34	1
+042714	フレイムウイング<sj:81c5><sj:81c6>	Flame Wing<sj:81c5><sj:81c6>	34	1
+04272c	フレイムウイング<sj:81c3><sj:81c4>	Flame Wing<sj:81c3><sj:81c4>	34	1
+042744	フレイムウイング<sj:81c1><sj:81c2>	Flame Wing<sj:81c1><sj:81c2>	34	1
+0427a0	デュアルドラゴン<sj:81c7>∧	Dual Dragon<sj:81c7>∧	27	1
+0427b8	デュアルドラゴン<sj:81c5><sj:81c6>	Dual Dragon<sj:81c5><sj:81c6>	34	1
+0427d0	デュアルドラゴン<sj:81c3><sj:81c4>	Dual Dragon<sj:81c3><sj:81c4>	34	1
+04283c	ウイングＡＴ<sj:81c7>∧	Wing AT<sj:81c7>∧	23	1
+042864	ウイングＡＴ<sj:81c3><sj:81c4>	Wing AT<sj:81c3><sj:81c4>	30	1
+042878	ウイングＡＴ<sj:81c1><sj:81c2>	Wing AT<sj:81c1><sj:81c2>	30	1
+0428c4	ウイングＤＦ<sj:81c7>∧	Wing DF<sj:81c7>∧	23	1
+0428d8	ウイングＤＦ<sj:81c5><sj:81c6>	Wing DF<sj:81c5><sj:81c6>	30	1
+0428ec	ウイングＤＦ<sj:81cf><sj:81d0>	Wing DF<sj:81cf><sj:81d0>	30	1
+042900	ウイングＤＦ<sj:81c1><sj:81c2>	Wing DF<sj:81c1><sj:81c2>	30	1
+04294c	ホエールＣＲＳ<sj:81d1><sj:81d2>	Whale CRS<sj:81d1><sj:81d2>	32	1
+042960	ホエールＣＲＳ<sj:81c5><sj:81c6>	Whale CRS<sj:81c5><sj:81c6>	32	1
+042974	ホエールＣＲＳ<sj:81c3><sj:81c4>	Whale CRS<sj:81c3><sj:81c4>	32	1
+042988	ホエールＣＲＳ<sj:81c1><sj:81c2>	Whale CRS<sj:81c1><sj:81c2>	32	1
+0429d4	リバースウルフ<sj:81c7>∧	Reverse Wolf<sj:81c7>∧	25	1
+0429e8	リバースウルフ<sj:81c5><sj:81c6>	Reverse Wolf<sj:81c5><sj:81c6>	32	1
+0429fc	リバースウルフ<sj:81c3><sj:81c4>	Reverse Wolf<sj:81c3><sj:81c4>	32	1
+042a10	リバースウルフ<sj:81c1><sj:81c2>	Reverse Wolf<sj:81c1><sj:81c2>	32	1
+042a4c	バウンドアタック<sj:81d1><sj:81d2>	Bound Attack<sj:81d1><sj:81d2>	34	1
+042a64	バウンドアタック<sj:81c7>∧	Bound Attack<sj:81c7>∧	27	1
+042a7c	バウンドアタック<sj:81c5><sj:81c6>	Bound Attack<sj:81c5><sj:81c6>	34	1
+042a94	バウンドアタック<sj:81c3><sj:81c4>	Bound Attack<sj:81c3><sj:81c4>	34	1
+042aac	バウンドアタック<sj:81c1><sj:81c2>	Bound Attack<sj:81c1><sj:81c2>	34	1
+042b08	スパークアタック<sj:81c7>∧	Spark Attack<sj:81c7>∧	27	1
+042b20	スパークアタック<sj:81c5><sj:81c6>	Spark Attack<sj:81c5><sj:81c6>	34	1
+042b38	スパークアタック<sj:81c3><sj:81c4>	Spark Attack<sj:81c3><sj:81c4>	34	1
+042b50	スパークアタック<sj:81c1><sj:81c2>	Spark Attack<sj:81c1><sj:81c2>	34	1
+042bac	ローラーアタック<sj:81c7>∧	Roller Attack<sj:81c7>∧	27	1
+042bc4	ローラーアタック<sj:81c5><sj:81c6>	Roller Attack<sj:81c5><sj:81c6>	34	1
+042bdc	ローラーアタック<sj:81c3><sj:81c4>	Roller Attack<sj:81c3><sj:81c4>	34	1
+042bf4	ローラーアタック<sj:81c1><sj:81c2>	Roller Attack<sj:81c1><sj:81c2>	34	1
+042c58	ウォーライオン<sj:81c7>∧	War Lion<sj:81c7>∧	25	1
+042c6c	ウォーライオン<sj:81c5><sj:81c6>	War Lion<sj:81c5><sj:81c6>	32	1
+042c80	ウォーライオン<sj:81c1><sj:81c2>	War Lion<sj:81c1><sj:81c2>	32	1
+042ccc	ウォーベアー<sj:81c7>∧	War Bear<sj:81c7>∧	23	1
+042cf4	ウォーベアー<sj:81c3><sj:81c4>	War Bear<sj:81c3><sj:81c4>	30	1
+042d08	ウォーベアー<sj:81c1><sj:81c2>	War Bear<sj:81c1><sj:81c2>	30	1
+042d54	ウォーモンキー<sj:81c7>∧	War Monkey<sj:81c7>∧	25	1
+042d68	ウォーモンキー<sj:81c5><sj:81c6>	War Monkey<sj:81c5><sj:81c6>	32	1
+042d7c	ウォーモンキー<sj:81c3><sj:81c4>	War Monkey<sj:81c3><sj:81c4>	32	1
+042d90	ウォーモンキー<sj:81c1><sj:81c2>	War Monkey<sj:81c1><sj:81c2>	32	1
+042db4	マックスシールド<sj:81d1><sj:81d2>	Max Shield<sj:81d1><sj:81d2>	34	1
+042de4	マックスシールド<sj:81c7>∧	Max Shield<sj:81c7>∧	27	1
+042dfc	マックスシールド<sj:81c5><sj:81c6>	Max Shield<sj:81c5><sj:81c6>	34	1
+042e14	マックスシールド<sj:81c3><sj:81c4>	Max Shield<sj:81c3><sj:81c4>	34	1
+042e2c	マックスシールド<sj:81c1><sj:81c2>	Max Shield<sj:81c1><sj:81c2>	34	1
+042e88	ウイングカッター<sj:81cf><sj:81d0>	Wing Cutter<sj:81cf><sj:81d0>	34	1
+042ea0	ウイングカッター<sj:81c5><sj:81c6>	Wing Cutter<sj:81c5><sj:81c6>	34	1
+042eb8	ウイングカッター<sj:81c3><sj:81c4>	Wing Cutter<sj:81c3><sj:81c4>	34	1
+042ed0	ウイングカッター<sj:81c1><sj:81c2>	Wing Cutter<sj:81c1><sj:81c2>	34	1
+042f24	タートルＳＶＶ<sj:81c7>∧	Turtle SVV<sj:81c7>∧	25	1
+042f38	タートルＳＶＶ<sj:81c5><sj:81c6>	Turtle SVV<sj:81c5><sj:81c6>	32	1
+042f60	タートルＳＶＶ<sj:81c1><sj:81c2>	Turtle SVV<sj:81c1><sj:81c2>	32	1
+042fac	シザーカッター<sj:81c7>∧	Scissor Cutter<sj:81c7>∧	25	1
+042fc0	シザーカッター<sj:81c5><sj:81c6>	Scissor Cutter<sj:81c5><sj:81c6>	32	1
+042fd4	シザーカッター<sj:81d1><sj:81d2>	Scissor Cutter<sj:81d1><sj:81d2>	32	1
+042fe8	シザーカッター<sj:81c1><sj:81c2>	Scissor Cutter<sj:81c1><sj:81c2>	32	1
+04300c	スターシェイプ<sj:81cf><sj:81d0>	Star Shape<sj:81cf><sj:81d0>	32	1
+043034	スターシェイプ<sj:81c7>∧	Star Shape<sj:81c7>∧	25	1
+043048	スターシェイプ<sj:81c5><sj:81c6>	Star Shape<sj:81c5><sj:81c6>	32	1
+04305c	スターシェイプ<sj:81c3><sj:81c4>	Star Shape<sj:81c3><sj:81c4>	32	1
+043070	スターシェイプ<sj:81c1><sj:81c2>	Star Shape<sj:81c1><sj:81c2>	32	1
+0430c4	トリプルウイング<sj:81c7>∧	Triple Wing<sj:81c7>∧	27	1
+0430dc	トリプルウイング<sj:81c5><sj:81c6>	Triple Wing<sj:81c5><sj:81c6>	34	1
+0430f4	トリプルウイング<sj:81c3><sj:81c4>	Triple Wing<sj:81c3><sj:81c4>	34	1
+04310c	トリプルウイング<sj:81c1><sj:81c2>	Triple Wing<sj:81c1><sj:81c2>	34	1
+043160	ナイトクロウズ<sj:81c7>∧	Night Crows<sj:81c7>∧	25	1
+043174	ナイトクロウズ<sj:81c5><sj:81c6>	Night Crows<sj:81c5><sj:81c6>	32	1
+043188	ナイトクロウズ<sj:81c3><sj:81c4>	Night Crows<sj:81c3><sj:81c4>	32	1
+04319c	ナイトクロウズ<sj:81c1><sj:81c2>	Night Crows<sj:81c1><sj:81c2>	32	1
+0431f0	スマッシュＴＴＬ<sj:81c7>∧	Smash TTL<sj:81c7>∧	27	1
+043208	スマッシュＴＴＬ<sj:81c5><sj:81c6>	Smash TTL<sj:81c5><sj:81c6>	34	1
+043220	スマッシュＴＴＬ<sj:81c3><sj:81c4>	Smash TTL<sj:81c3><sj:81c4>	34	1
+043238	スマッシュＴＴＬ<sj:81c1><sj:81c2>	Smash TTL<sj:81c1><sj:81c2>	34	1
+043278	アッパーＤＲＧ<sj:81d1><sj:81d2>	Upper DRG<sj:81d1><sj:81d2>	32	1
+04328c	アッパーＤＲＧ<sj:81c7>∧	Upper DRG<sj:81c7>∧	25	1
+0432a0	アッパーＤＲＧ<sj:81c5><sj:81c6>	Upper DRG<sj:81c5><sj:81c6>	32	1
+0432b4	アッパーＤＲＧ<sj:81c3><sj:81c4>	Upper DRG<sj:81c3><sj:81c4>	32	1
+0432c8	アッパーＤＲＧ<sj:81c1><sj:81c2>	Upper DRG<sj:81c1><sj:81c2>	32	1
+0432ec	クロススパイク<sj:81d5><sj:81d6>	Cross Spike<sj:81d5><sj:81d6>	32	1
+043314	クロススパイク<sj:81c7>∧	Cross Spike<sj:81c7>∧	25	1
+043328	クロススパイク<sj:81c5><sj:81c6>	Cross Spike<sj:81c5><sj:81c6>	32	1
+04333c	クロススパイク<sj:81c3><sj:81c4>	Cross Spike<sj:81c3><sj:81c4>	32	1
+043350	クロススパイク<sj:81c1><sj:81c2>	Cross Spike<sj:81c1><sj:81c2>	32	1
+04339c	タイガーＤＦ<sj:81c7>∧	Tiger DF<sj:81c7>∧	23	1
+0433b0	タイガーＤＦ<sj:81c5><sj:81c6>	Tiger DF<sj:81c5><sj:81c6>	30	1
+0433c4	タイガーＤＦ<sj:81c3><sj:81c4>	Tiger DF<sj:81c3><sj:81c4>	30	1
+0433d8	タイガーＤＦ<sj:81d1><sj:81d2>	Tiger DF<sj:81d1><sj:81d2>	30	1
+043438	ダブルウィング<sj:81c5><sj:81c6>	Double Wing<sj:81c5><sj:81c6>	32	1
+04344c	ダブルウィング<sj:81c3><sj:81c4>	Double Wing<sj:81c3><sj:81c4>	32	1
+043460	ダブルウィング<sj:81c1><sj:81c2>	Double Wing<sj:81c1><sj:81c2>	32	1
+0434b4	リバースドラゴン<sj:81c7>∧	Reverse Dragon<sj:81c7>∧	27	1
+0434cc	リバースドラゴン<sj:81c5><sj:81c6>	Reverse Dragon<sj:81c5><sj:81c6>	34	1
+0434e4	リバースドラゴン<sj:81c3><sj:81c4>	Reverse Dragon<sj:81c3><sj:81c4>	34	1
+0434fc	リバースドラゴン<sj:81d3><sj:81d4>	Reverse Dragon<sj:81d3><sj:81d4>	34	1
+043528	レジェンドベース<sj:81c3><sj:81c4>	Legend Base<sj:81c3><sj:81c4>	34	1
+043554	アースウイング<sj:81d1><sj:81d2>	Earth Wing<sj:81d1><sj:81d2>	32	1
+043568	アースウイング<sj:81cf><sj:81d0>	Earth Wing<sj:81cf><sj:81d0>	32	1
+0435b8	アースウイング<sj:81c7>∧	Earth Wing<sj:81c7>∧	25	1
+0435cc	アースウイング<sj:81c5><sj:81c6>	Earth Wing<sj:81c5><sj:81c6>	32	1
+0435e0	アースウイング<sj:81c3><sj:81c4>	Earth Wing<sj:81c3><sj:81c4>	32	1
+043604	Ｇ−スペシャル<sj:81d1><sj:81d2>	G-Special<sj:81d1><sj:81d2>	32	1
+043618	Ｇ−スペシャル<sj:81cf><sj:81d0>	G-Special<sj:81cf><sj:81d0>	32	1
+043668	Ｇ−スペシャル<sj:81c7>∧	G-Special<sj:81c7>∧	25	1
+04367c	Ｇ−スペシャル<sj:81c5><sj:81c6>	G-Special<sj:81c5><sj:81c6>	32	1
+043690	Ｇ−スペシャル<sj:81c3><sj:81c4>	G-Special<sj:81c3><sj:81c4>	32	1
+0436b4	マグネフラット<sj:81d1><sj:81d2>	Magne Flat<sj:81d1><sj:81d2>	32	1
+0436c8	マグネフラット<sj:81cf><sj:81d0>	Magne Flat<sj:81cf><sj:81d0>	32	1
+043718	マグネフラット<sj:81c7>∧	Magne Flat<sj:81c7>∧	25	1
+04372c	マグネフラット<sj:81c5><sj:81c6>	Magne Flat<sj:81c5><sj:81c6>	32	1
+043740	マグネフラット<sj:81c3><sj:81c4>	Magne Flat<sj:81c3><sj:81c4>	32	1
+043764	グリフォリオン<sj:81d1><sj:81d2>	Gryffolion<sj:81d1><sj:81d2>	32	1
+043778	グリフォリオン<sj:81cf><sj:81d0>	Gryffolion<sj:81cf><sj:81d0>	32	1
+0437c8	グリフォリオン<sj:81c7>∧	Gryffolion<sj:81c7>∧	25	1
+0437dc	グリフォリオン<sj:81c5><sj:81c6>	Gryffolion<sj:81c5><sj:81c6>	32	1
+0437f0	グリフォリオン<sj:81c3><sj:81c4>	Gryffolion<sj:81c3><sj:81c4>	32	1
+043804	ジャンピング<sj:81d1><sj:81d2>	Jumping<sj:81d1><sj:81d2>	30	1
+043818	ジャンピング<sj:81cf><sj:81d0>	Jumping<sj:81cf><sj:81d0>	30	1
+043868	ジャンピング<sj:81c7>∧	Jumping<sj:81c7>∧	23	1
+04387c	ジャンピング<sj:81c5><sj:81c6>	Jumping<sj:81c5><sj:81c6>	30	1
+043890	ジャンピング<sj:81c3><sj:81c4>	Jumping<sj:81c3><sj:81c4>	30	1
+0438b4	フォートレス<sj:81d1><sj:81d2>	Fortress<sj:81d1><sj:81d2>	30	1
+0438c8	フォートレス<sj:81cf><sj:81d0>	Fortress<sj:81cf><sj:81d0>	30	1
+043918	フォートレス<sj:81c7>∧	Fortress<sj:81c7>∧	23	1
+04392c	フォートレス<sj:81c5><sj:81c6>	Fortress<sj:81c5><sj:81c6>	30	1
+043940	フォートレス<sj:81c3><sj:81c4>	Fortress<sj:81c3><sj:81c4>	30	1
+043964	ＦＡクラッチ<sj:81d1><sj:81d2>	FA Clutch<sj:81d1><sj:81d2>	30	1
+043978	ＦＡクラッチ<sj:81cf><sj:81d0>	FA Clutch<sj:81cf><sj:81d0>	30	1
+0439c8	ＦＡクラッチ<sj:81c7>∧	FA Clutch<sj:81c7>∧	23	1
+0439dc	ＦＡクラッチ<sj:81c5><sj:81c6>	FA Clutch<sj:81c5><sj:81c6>	30	1
+0439f0	ＦＡクラッチ<sj:81c3><sj:81c4>	FA Clutch<sj:81c3><sj:81c4>	30	1
+043a14	フレイムチェンジ<sj:81d1><sj:81d2>	Flame Change<sj:81d1><sj:81d2>	34	1
+043a2c	フレイムチェンジ<sj:81cf><sj:81d0>	Flame Change<sj:81cf><sj:81d0>	34	1
+043a8c	フレイムチェンジ<sj:81c7>∧	Flame Change<sj:81c7>∧	27	1
+043aa4	フレイムチェンジ<sj:81c5><sj:81c6>	Flame Change<sj:81c5><sj:81c6>	34	1
+043abc	フレイムチェンジ<sj:81c3><sj:81c4>	Flame Change<sj:81c3><sj:81c4>	34	1
+043ae8	ファントムＧＲＰ<sj:81d1><sj:81d2>	Phantom GRP<sj:81d1><sj:81d2>	34	1
+043b00	ファントムＧＲＰ<sj:81cf><sj:81d0>	Phantom GRP<sj:81cf><sj:81d0>	34	1
+043b60	ファントムＧＲＰ<sj:81c7>∧	Phantom GRP<sj:81c7>∧	27	1
+043b78	ファントムＧＲＰ<sj:81c5><sj:81c6>	Phantom GRP<sj:81c5><sj:81c6>	34	1
+043b90	ファントムＧＲＰ<sj:81c3><sj:81c4>	Phantom GRP<sj:81c3><sj:81c4>	34	1
+043bbc	スパイラルＣＨ<sj:81d1><sj:81d2>	Spiral CH<sj:81d1><sj:81d2>	32	1
+043bd0	スパイラルＣＨ<sj:81cf><sj:81d0>	Spiral CH<sj:81cf><sj:81d0>	32	1
+043c20	スパイラルＣＨ<sj:81c7>∧	Spiral CH<sj:81c7>∧	25	1
+043c34	スパイラルＣＨ<sj:81c5><sj:81c6>	Spiral CH<sj:81c5><sj:81c6>	32	1
+043c48	スパイラルＣＨ<sj:81c3><sj:81c4>	Spiral CH<sj:81c3><sj:81c4>	32	1
+043c6c	メタルボール<sj:81d1><sj:81d2>	Metal Ball<sj:81d1><sj:81d2>	30	1
+043c80	メタルボール<sj:81cf><sj:81d0>	Metal Ball<sj:81cf><sj:81d0>	30	1
+043cd0	メタルボール<sj:81c7>∧	Metal Ball<sj:81c7>∧	23	1
+043ce4	メタルボール<sj:81c5><sj:81c6>	Metal Ball<sj:81c5><sj:81c6>	30	1
+043cf8	メタルボール<sj:81c3><sj:81c4>	Metal Ball<sj:81c3><sj:81c4>	30	1
+043d1c	メタルチェンジ<sj:81d1><sj:81d2>	Metal Change<sj:81d1><sj:81d2>	32	1
+043d30	メタルチェンジ<sj:81cf><sj:81d0>	Metal Change<sj:81cf><sj:81d0>	32	1
+043d80	メタルチェンジ<sj:81c7>∧	Metal Change<sj:81c7>∧	25	1
+043d94	メタルチェンジ<sj:81c5><sj:81c6>	Metal Change<sj:81c5><sj:81c6>	32	1
+043da8	メタルチェンジ<sj:81c3><sj:81c4>	Metal Change<sj:81c3><sj:81c4>	32	1
+043dcc	メタルスティング<sj:81d1><sj:81d2>	Metal Sting<sj:81d1><sj:81d2>	34	1
+043de4	メタルスティング<sj:81cf><sj:81d0>	Metal Sting<sj:81cf><sj:81d0>	34	1
+043e44	メタルスティング<sj:81c7>∧	Metal Sting<sj:81c7>∧	27	1
+043e5c	メタルスティング<sj:81c5><sj:81c6>	Metal Sting<sj:81c5><sj:81c6>	34	1
+043e74	メタルスティング<sj:81c3><sj:81c4>	Metal Sting<sj:81c3><sj:81c4>	34	1
+043ea0	ベアリング<sj:81d1><sj:81d2>	Bearing<sj:81d1><sj:81d2>	28	1
+043eb0	ベアリング<sj:81cf><sj:81d0>	Bearing<sj:81cf><sj:81d0>	28	1
+043ef0	ベアリング<sj:81c7>∧	Bearing<sj:81c7>∧	21	1
+043f00	ベアリング<sj:81c5><sj:81c6>	Bearing<sj:81c5><sj:81c6>	28	1
+043f10	ベアリング<sj:81c3><sj:81c4>	Bearing<sj:81c3><sj:81c4>	28	1
+043f2c	オートチェンジ<sj:81d1><sj:81d2>	Auto Change<sj:81d1><sj:81d2>	32	1
+043f40	オートチェンジ<sj:81cf><sj:81d0>	Auto Change<sj:81cf><sj:81d0>	32	1
+043f90	オートチェンジ<sj:81c7>∧	Auto Change<sj:81c7>∧	25	1
+043fa4	オートチェンジ<sj:81c5><sj:81c6>	Auto Change<sj:81c5><sj:81c6>	32	1
+043fb8	オートチェンジ<sj:81c3><sj:81c4>	Auto Change<sj:81c3><sj:81c4>	32	1
+043fdc	ＳＧセミフラット<sj:81d1><sj:81d2>	SG Semi Flat<sj:81d1><sj:81d2>	34	1
+043ff4	ＳＧセミフラット<sj:81cf><sj:81d0>	SG Semi Flat<sj:81cf><sj:81d0>	34	1
+044054	ＳＧセミフラット<sj:81c7>∧	SG Semi Flat<sj:81c7>∧	27	1
+04406c	ＳＧセミフラット<sj:81c5><sj:81c6>	SG Semi Flat<sj:81c5><sj:81c6>	34	1
+044084	ＳＧセミフラット<sj:81c3><sj:81c4>	SG Semi Flat<sj:81c3><sj:81c4>	34	1
+0440b0	ＳＧフラット<sj:81d1><sj:81d2>	SG Flat<sj:81d1><sj:81d2>	30	1
+0440c4	ＳＧフラット<sj:81cf><sj:81d0>	SG Flat<sj:81cf><sj:81d0>	30	1
+044114	ＳＧフラット<sj:81c7>∧	SG Flat<sj:81c7>∧	23	1
+044128	ＳＧフラット<sj:81c5><sj:81c6>	SG Flat<sj:81c5><sj:81c6>	30	1
+04413c	ＳＧフラット<sj:81c3><sj:81c4>	SG Flat<sj:81c3><sj:81c4>	30	1
+044160	ＳＧシャープ<sj:81d1><sj:81d2>	SG Sharp<sj:81d1><sj:81d2>	30	1
+044174	ＳＧシャープ<sj:81cf><sj:81d0>	SG Sharp<sj:81cf><sj:81d0>	30	1
+0441c4	ＳＧシャープ<sj:81c7>∧	SG Sharp<sj:81c7>∧	23	1
+0441d8	ＳＧシャープ<sj:81c5><sj:81c6>	SG Sharp<sj:81c5><sj:81c6>	30	1
+0441ec	ＳＧシャープ<sj:81c3><sj:81c4>	SG Sharp<sj:81c3><sj:81c4>	30	1
+044210	ストームグリップ<sj:81d1><sj:81d2>	Storm Grip<sj:81d1><sj:81d2>	34	1
+044228	ストームグリップ<sj:81cf><sj:81d0>	Storm Grip<sj:81cf><sj:81d0>	34	1
+044288	ストームグリップ<sj:81c7>∧	Storm Grip<sj:81c7>∧	27	1
+0442a0	ストームグリップ<sj:81c5><sj:81c6>	Storm Grip<sj:81c5><sj:81c6>	34	1
+0442b8	ストームグリップ<sj:81c3><sj:81c4>	Storm Grip<sj:81c3><sj:81c4>	34	1
+0442e4	ザ・ウエイト<sj:81d9>∠	The Weight<sj:81d9>∠	23	1
+044338	ウイングスレイブ<sj:81c7>∧	Wing Slave<sj:81c7>∧	27	1
+044350	ウイングスレイブ<sj:81c5><sj:81c6>	Wing Slave<sj:81c5><sj:81c6>	34	1
+044368	ウイングスレイブ<sj:81c3><sj:81c4>	Wing Slave<sj:81c3><sj:81c4>	34	1
+044380	ウイングスレイブ<sj:81c1><sj:81c2>	Wing Slave<sj:81c1><sj:81c2>	34	1
+0443cc	テンワイド<sj:81c7>∧	Ten Wide<sj:81c7>∧	21	1
+0443dc	テンワイド<sj:81c5><sj:81c6>	Ten Wide<sj:81c5><sj:81c6>	28	1
+0443ec	テンワイド<sj:81c3><sj:81c4>	Ten Wide<sj:81c3><sj:81c4>	28	1
+0443fc	テンワイド<sj:81c1><sj:81c2>	Ten Wide<sj:81c1><sj:81c2>	28	1
+044440	ヘビィアタック<sj:81c7>∧	Heavy Attack<sj:81c7>∧	25	1
+044454	ヘビィアタック<sj:81c5><sj:81c6>	Heavy Attack<sj:81c5><sj:81c6>	32	1
+044468	ヘビィアタック<sj:81c3><sj:81c4>	Heavy Attack<sj:81c3><sj:81c4>	32	1
+04447c	ヘビィアタック<sj:81c1><sj:81c2>	Heavy Attack<sj:81c1><sj:81c2>	32	1
+0444c0	ワイドＤＦ<sj:81c7>∧	Wide DF<sj:81c7>∧	21	1
+0444d0	ワイドＤＦ<sj:81c5><sj:81c6>	Wide DF<sj:81c5><sj:81c6>	28	1
+0444e0	ワイドＤＦ<sj:81c3><sj:81c4>	Wide DF<sj:81c3><sj:81c4>	28	1
+0444f0	ワイドＤＦ<sj:81c1><sj:81c2>	Wide DF<sj:81c1><sj:81c2>	28	1
+04452c	スパーク<sj:81c7>∧	Spark<sj:81c7>∧	19	1
+04453c	スパーク<sj:81c5><sj:81c6>	Spark<sj:81c5><sj:81c6>	26	1
+04454c	スパーク<sj:81c3><sj:81c4>	Spark<sj:81c3><sj:81c4>	26	1
+04455c	スパーク<sj:81c1><sj:81c2>	Spark<sj:81c1><sj:81c2>	26	1
+044590	ワイド<sj:81c7>∧	Wide<sj:81c7>∧	17	1
+04459c	ワイド<sj:81c5><sj:81c6>	Wide<sj:81c5><sj:81c6>	24	1
+0445a8	ワイド<sj:81c3><sj:81c4>	Wide<sj:81c3><sj:81c4>	24	1
+0445b4	ワイド<sj:81c1><sj:81c2>	Wide<sj:81c1><sj:81c2>	24	1
+0445e0	ヘビィ<sj:81c7>∧	Heavy<sj:81c7>∧	17	1
+0445ec	ヘビィ<sj:81c5><sj:81c6>	Heavy<sj:81c5><sj:81c6>	24	1
+0445f8	ヘビィ<sj:81c3><sj:81c4>	Heavy<sj:81c3><sj:81c4>	24	1
+044604	ヘビィ<sj:81c1><sj:81c2>	Heavy<sj:81c1><sj:81c2>	24	1
+044638	バランス<sj:81c7>∧	Balance<sj:81c7>∧	19	1
+044648	バランス<sj:81c5><sj:81c6>	Balance<sj:81c5><sj:81c6>	26	1
+044658	バランス<sj:81c3><sj:81c4>	Balance<sj:81c3><sj:81c4>	26	1
+044668	バランス<sj:81c1><sj:81c2>	Balance<sj:81c1><sj:81c2>	26	1
+0446ac	エイトバランス<sj:81c7>∧	Eight Balance<sj:81c7>∧	25	1
+0446c0	エイトバランス<sj:81c5><sj:81c6>	Eight Balance<sj:81c5><sj:81c6>	32	1
+0446d4	エイトバランス<sj:81c3><sj:81c4>	Eight Balance<sj:81c3><sj:81c4>	32	1
+0446e8	エイトバランス<sj:81c1><sj:81c2>	Eight Balance<sj:81c1><sj:81c2>	32	1
+044734	エイトヘビィ<sj:81c7>∧	Eight Heavy<sj:81c7>∧	23	1
+044748	エイトヘビィ<sj:81c5><sj:81c6>	Eight Heavy<sj:81c5><sj:81c6>	30	1
+04475c	エイトヘビィ<sj:81c3><sj:81c4>	Eight Heavy<sj:81c3><sj:81c4>	30	1
+044770	エイトヘビィ<sj:81c1><sj:81c2>	Eight Heavy<sj:81c1><sj:81c2>	30	1
+0447bc	エイトワイド<sj:81c7>∧	Eight Wide<sj:81c7>∧	23	1
+0447d0	エイトワイド<sj:81c5><sj:81c6>	Eight Wide<sj:81c5><sj:81c6>	30	1
+0447e4	エイトワイド<sj:81c3><sj:81c4>	Eight Wide<sj:81c3><sj:81c4>	30	1
+0447f8	エイトワイド<sj:81c1><sj:81c2>	Eight Wide<sj:81c1><sj:81c2>	30	1

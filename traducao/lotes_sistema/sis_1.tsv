@@ -1,0 +1,347 @@
+id	japones	portugues	limite	ponteiros
+041fb4	キッズドラグーン	Kids Drg	8	1
+041fc8	ブースター２	Booster2	8	1
+041fd8	ブースター３	Booster3	8	1
+041fe8	ブースター４	Booster4	8	1
+041ff8	ブースター５	Booster5	8	1
+042008	おじさん	Tio	8	1
+042014	ミズハラ・チチ	Sr. Tate	14	1
+042024	じっちゃん	Vovô	10	3
+042030	ダイテンジ	Dickinson	10	3
+042040	ブレーダーDJ	DJ Blader	12	6
+042050	キョウジュ	Kenny	10	3
+04205c	マサムネ	Masamune	8	2
+042068	チザン・マサムネ	Chizan Masamune	16	1
+04207c	ペガシオン	Pegasion	10	1
+042088	カオル	Kaoru	6	2
+042090	アモウ・カオル	Kaoru Amou	14	2
+0420a0	キヨシ	Kiyosi	6	1
+0420a8	オオマツ・キヨシ	Kiyoshi Oomatsu	16	1
+0420bc	ガルマーン	Galman	10	1
+0420c8	キキ	Kev	4	3
+0420d0	ガルクス	Galux	8	1
+0420dc	マオ	Mari	4	3
+0420e4	ガルオン	Galeon	8	1
+0420f0	ライ	Lee	4	3
+0420f8	ウルボーグ	Wolborg	10	1
+042104	ユーリ	Tala	6	3
+04210c	グリフォリオン	Gryffolion	14	2
+04211c	ラルフ	Robert	6	3
+042124	トライグル	Trygle	10	1
+042130	マイケル	Michael	8	3
+04213c	セーイチ	Seiichi	8	3
+042148	アキラ	Akira	6	3
+042150	ノブオ	Nobuo	6	3
+042158	ドラシエル	Draciel	10	1
+042164	マックス	Max	8	2
+042170	ミズハラ・マックス	Max Tate	18	2
+042184	ドライガー	Driger	10	1
+042190	レイ	Ray	4	2
+042198	コン・レイ	Ray Kon	10	2
+0421a4	ドランザー	Dranzer	10	1
+0421b0	カイ	Kai	4	2
+0421b8	ヒワタリ・カイ	Kai Hiwatari	14	2
+0421c8	ドラグーン	Dragoon	10	1
+0421d4	タカオ	Tyson	6	2
+0421dc	キノミヤ・タカオ	Tyson Granger	16	2
+0421f0	Ａドラグーン	A. Dragoon	12	1
+042200	ダイチ	Daichi	6	2
+042208	スメラギ・ダイチ	Daichi S	8	2
+04221c	ドランザーシューターＤＸ	Dranzer Shooter DX	24	1
+042238	ドライガーシューターＤＸ	Driger Shooter DX	24	1
+042254	ドラグーンシューターＤＸ	Dragoon Shooter DX	24	2
+042270	カタパルトグリップ	Catapult Grip	18	1
+042284	ベイグリップシューター	Bey Grip Shooter	22	1
+04229c	スナイパーグリップ	Sniper Grip	18	1
+0422b0	スプリングシューター	Spring Shooter	20	1
+0422c8	スライディングシューター	Sliding Shooter	24	1
+0422e4	ＥＺシューター	EZ Shooter	14	1
+042308	グレートエッヂ	Great Edge	14	1
+042318	ウイングブレード⇒⇔	Wing Blade-GR	20	1
+042330	ウイングブレード∨¬	Wing Blade-YL	20	1
+0423a8	ウイングブレード	Wing Blade	16	1
+0423bc	Ｇメタルドラゴン	G Metal Dragon	16	1
+0423d0	グレートドラゴン⇒⇔	Great Dragon-GR	20	1
+0423e8	グレートドラゴン∨¬	Great Dragon-YL	20	1
+042460	グレートドラゴン	Great Dragon	16	1
+042474	エイトアタッカー⇒⇔	Eight Attacker-GR	20	1
+04248c	エイトアタッカー∨¬	Eight Attacker-YL	20	1
+042504	エイトアタッカー	Eight Attacker	16	1
+042518	クロスグリフォン⇒⇔	Cross Griffon-GR	20	1
+042530	クロスグリフォン∨¬	Cross Griffon-YL	20	1
+0425a8	クロスグリフォン	Cross Griffon	16	1
+0425d0	エイトスパイク∨¬	Eight Spike-YL	18	1
+042634	エイトスパイク	Eight Spike	14	1
+042644	クロスファング⇒⇔	Cross Fang-GR	18	1
+042658	クロスファング∨¬	Cross Fang-YL	18	1
+0426bc	クロスファング	Cross Fang	14	1
+0426cc	フレイムウイング⇒⇔	Flame Wing-GR	20	1
+0426e4	フレイムウイング∨¬	Flame Wing-YL	20	1
+04275c	フレイムウイング	Flame Wing	16	1
+042770	デュアルドラゴン⇒⇔	Dual Dragon-GR	20	1
+042788	デュアルドラゴン∨¬	Dual Dragon-YL	20	1
+0427e8	デュアルドラゴン∀∃	Dual Dragon-OR	20	1
+042800	デュアルドラゴン	Dual Dragon	16	1
+042814	ウイングＡＴ⇒⇔	Wing AT-GR	16	1
+042828	ウイングＡＴ∨¬	Wing AT-YL	16	1
+042850	ウイングＡＴ∀∃	Wing AT-OR	16	1
+04288c	ウイングＡＴ	Wing AT	12	1
+04289c	ウイングＤＦ⇒⇔	Wing DF-GR	16	1
+0428b0	ウイングＤＦ∨¬	Wing DF-YL	16	1
+042914	ウイングＤＦ	Wing DF	12	1
+042924	ホエールＣＲＳ⇒⇔	Whale CRS-GR	18	1
+042938	ホエールＣＲＳ∨¬	Whale CRS-YL	18	1
+04299c	ホエールＣＲＳ	Whale CRS	14	1
+0429ac	リバースウルフ⇒⇔	Reverse Wolf-GR	18	1
+0429c0	リバースウルフ∨¬	Reverse Wolf-YL	18	1
+042a24	リバースウルフ	Reverse Wolf	14	1
+042a34	バウンドアタック⇒⇔	Bound Attack-GR	20	1
+042ac4	バウンドアタック	Bound Attack	16	1
+042ad8	スパークアタック⇒⇔	Spark Attack-GR	20	1
+042af0	スパークアタック∨¬	Spark Attack-YL	20	1
+042b68	スパークアタック	Spark Attack	16	1
+042b7c	ローラーアタック∀∃	Roller Attack-OR	20	1
+042b94	ローラーアタック∨¬	Roller Attack-YL	20	1
+042c0c	ローラーアタック	Roller Attack	16	1
+042c20	ウォーリンクス	War Lynx	14	1
+042c30	ウォーライオン⇒⇔	War Lion-GR	18	1
+042c44	ウォーライオン∨¬	War Lion-YL	18	1
+042c94	ウォーライオン	War Lion	14	1
+042ca4	ウォーベアー⇒⇔	War Bear-GR	16	1
+042cb8	ウォーベアー∨¬	War Bear-YL	16	1
+042ce0	ウォーベアー∀∃	War Bear-OR	16	1
+042d1c	ウォーベアー	War Bear	12	1
+042d2c	ウォーモンキー⇒⇔	War Monkey-GR	18	1
+042d40	ウォーモンキー∨¬	War Monkey-YL	18	1
+042da4	ウォーモンキー	War Monkey	14	1
+042dcc	マックスシールド∨¬	Max Shield-YL	20	1
+042e44	マックスシールド	Max Shield	16	1
+042e58	ウイングカッター⇒⇔	Wing Cutter-GR	20	1
+042e70	ウイングカッター∨¬	Wing Cutter-YL	20	1
+042ee8	ウイングカッター	Wing Cutter	16	1
+042efc	タートルＳＶＶ⇒⇔	Turtle SVV-GR	18	1
+042f10	タートルＳＶＶ∨¬	Turtle SVV-YL	18	1
+042f4c	タートルＳＶＶ∀∃	Turtle SVV-OR	18	1
+042f74	タートルＳＶＶ	Turtle SVV	14	1
+042f84	シザーカッター⇒⇔	Scissor Cutter-GR	18	1
+042f98	シザーカッター∨¬	Scissor Cutter-YL	18	1
+042ffc	シザーカッター	Scissor Cutter	14	1
+043020	スターシェイプ∨¬	Star Shape-YL	18	1
+043084	スターシェイプ	Star Shape	14	1
+043094	トリプルウイング⇒⇔	Triple Wing-GR	20	1
+0430ac	トリプルウイング∨¬	Triple Wing-YL	20	1
+043124	トリプルウイング	Triple Wing	16	1
+043138	ナイトクロウズ⇒⇔	Night Crows-GR	18	1
+04314c	ナイトクロウズ∨¬	Night Crows-YL	18	1
+0431b0	ナイトクロウズ	Night Crows	14	1
+0431c0	スマッシュＴＴＬ⇒⇔	Smash TTL-GR	20	1
+0431d8	スマッシュＴＴＬ∨¬	Smash TTL-YL	20	1
+043250	スマッシュＴＴＬ	Smash TTL	16	1
+043264	アッパーＤＲＧ⇒⇔	Upper DRG-GR	18	1
+0432dc	アッパーＤＲＧ	Upper DRG	14	1
+043300	クロススパイク∨¬	Cross Spike-YL	18	1
+043364	クロススパイク	Cross Spike	14	1
+043374	タイガーＤＦ⇒⇔	Tiger DF-GR	16	1
+043388	タイガーＤＦ∨¬	Tiger DF-YL	16	1
+0433ec	タイガーＤＦ	Tiger DF	12	1
+0433fc	ダブルウィング⇒⇔	Double Wing-GR	18	1
+043410	ダブルウィング∨¬	Double Wing-YL	18	1
+043424	ダブルウィング∀∃	Double Wing-OR	18	1
+043474	ダブルウィング	Double Wing	14	1
+043484	リバースドラゴン⇒⇔	Reverse Dragon-GR	20	1
+04349c	リバースドラゴン∨¬	Reverse Dragon-YL	20	1
+043514	リバースドラゴン	Reverse Dragon	16	1
+043540	レジェンドベース	Legend Base	16	1
+04357c	アースウイング∀∃	Earth Wing-OR	18	1
+043590	アースウイング⇒⇔	Earth Wing-GR	18	1
+0435a4	アースウイング∨¬	Earth Wing-YL	18	1
+0435f4	アースウイング	Earth Wing	14	1
+04362c	Ｇ−スペシャル∀∃	G-Special-OR	18	1
+043640	Ｇ−スペシャル⇒⇔	G-Special-GR	18	1
+043654	Ｇ−スペシャル∨¬	G-Special-YL	18	1
+0436a4	Ｇ−スペシャル	G-Special	14	1
+0436dc	マグネフラット∀∃	Magne Flat-OR	18	1
+0436f0	マグネフラット⇒⇔	Magne Flat-GR	18	1
+043704	マグネフラット∨¬	Magne Flat-YL	18	1
+043754	マグネフラット	Magne Flat	14	1
+04378c	グリフォリオン∀∃	Gryffolion-OR	18	1
+0437a0	グリフォリオン⇒⇔	Gryffolion-GR	18	1
+0437b4	グリフォリオン∨¬	Gryffolion-YL	18	1
+04382c	ジャンピング∀∃	Jumping-OR	16	1
+043840	ジャンピング⇒⇔	Jumping-GR	16	1
+043854	ジャンピング∨¬	Jumping-YL	16	1
+0438a4	ジャンピング	Jumping	12	1
+0438dc	フォートレス∀∃	Fortress-OR	16	1
+0438f0	フォートレス⇒⇔	Fortress-GR	16	1
+043904	フォートレス∨¬	Fortress-YL	16	1
+043954	フォートレス	Fortress	12	1
+04398c	ＦＡクラッチ∀∃	FA Clutch-OR	16	1
+0439a0	ＦＡクラッチ⇒⇔	FA Clutch-GR	16	1
+0439b4	ＦＡクラッチ∨¬	FA Clutch-YL	16	1
+043a04	ＦＡクラッチ	FA Clutch	12	1
+043a44	フレイムチェンジ∀∃	Flame Change-OR	20	1
+043a5c	フレイムチェンジ⇒⇔	Flame Change-GR	20	1
+043a74	フレイムチェンジ∨¬	Flame Change-YL	20	1
+043ad4	フレイムチェンジ	Flame Change	16	1
+043b18	ファントムＧＲＰ∀∃	Phantom GRP-OR	20	1
+043b30	ファントムＧＲＰ⇒⇔	Phantom GRP-GR	20	1
+043b48	ファントムＧＲＰ∨¬	Phantom GRP-YL	20	1
+043ba8	ファントムＧＲＰ	Phantom GRP	16	1
+043be4	スパイラルＣＨ∀∃	Spiral CH-OR	18	1
+043bf8	スパイラルＣＨ⇒⇔	Spiral CH-GR	18	1
+043c0c	スパイラルＣＨ∨¬	Spiral CH-YL	18	1
+043c5c	スパイラルＣＨ	Spiral CH	14	1
+043c94	メタルボール∀∃	Metal Ball-OR	16	1
+043ca8	メタルボール⇒⇔	Metal Ball-GR	16	1
+043cbc	メタルボール∨¬	Metal Ball-YL	16	1
+043d0c	メタルボール	Metal Ball	12	1
+043d44	メタルチェンジ∀∃	Metal Change-OR	18	1
+043d58	メタルチェンジ⇒⇔	Metal Change-GR	18	1
+043d6c	メタルチェンジ∨¬	Metal Change-YL	18	1
+043dbc	メタルチェンジ	Metal Change	14	1
+043dfc	メタルスティング∀∃	Metal Sting-OR	20	1
+043e14	メタルスティング⇒⇔	Metal Sting-GR	20	1
+043e2c	メタルスティング∨¬	Metal Sting-YL	20	1
+043e8c	メタルスティング	Metal Sting	16	1
+043ec0	ベアリング∀∃	Bearing-OR	14	1
+043ed0	ベアリング⇒⇔	Bearing-GR	14	1
+043ee0	ベアリング∨¬	Bearing-YL	14	1
+043f20	ベアリング	Bearing	10	1
+043f54	オートチェンジ∀∃	Auto Change-OR	18	1
+043f68	オートチェンジ⇒⇔	Auto Change-GR	18	1
+043f7c	オートチェンジ∨¬	Auto Change-YL	18	1
+043fcc	オートチェンジ	Auto Change	14	1
+04400c	ＳＧセミフラット∀∃	SG Semi Flat-OR	20	1
+044024	ＳＧセミフラット⇒⇔	SG Semi Flat-GR	20	1
+04403c	ＳＧセミフラット∨¬	SG Semi Flat-YL	20	1
+04409c	ＳＧセミフラット	SG Semi Flat	16	1
+0440d8	ＳＧフラット∀∃	SG Flat-OR	16	1
+0440ec	ＳＧフラット⇒⇔	SG Flat-GR	16	1
+044100	ＳＧフラット∨¬	SG Flat-YL	16	1
+044150	ＳＧフラット	SG Flat	12	1
+044188	ＳＧシャープ∀∃	SG Sharp-OR	16	1
+04419c	ＳＧシャープ⇒⇔	SG Sharp-GR	16	1
+0441b0	ＳＧシャープ∨¬	SG Sharp-YL	16	1
+044200	ＳＧシャープ	SG Sharp	12	1
+044240	ストームグリップ∀∃	Storm Grip-OR	20	1
+044258	ストームグリップ⇒⇔	Storm Grip-GR	20	1
+044270	ストームグリップ∨¬	Storm Grip-YL	20	1
+0442d0	ストームグリップ	Storm Grip	16	1
+0442f8	ザ・ウエイト	The Weight	12	1
+044308	ウイングスレイブ⇒⇔	Wing Slave-GR	20	1
+044320	ウイングスレイブ∨¬	Wing Slave-YL	20	1
+044398	ウイングスレイブ	Wing Slave	16	1
+0443ac	テンワイド⇒⇔	Ten Wide-GR	14	1
+0443bc	テンワイド∨¬	Ten Wide-YL	14	1
+04440c	テンワイド	Ten Wide	10	1
+044418	ヘビィアタック⇒⇔	Heavy Attack-GR	18	1
+04442c	ヘビィアタック∨¬	Heavy Attack-YL	18	1
+044490	ヘビィアタック	Heavy Attack	14	1
+0444a0	ワイドＤＦ⇒⇔	Wide DF-GR	14	1
+0444b0	ワイドＤＦ∨¬	Wide DF-YL	14	1
+044500	ワイドＤＦ	Wide DF	10	1
+04450c	スパーク⇒⇔	Spark-GR	12	1
+04451c	スパーク∨¬	Spark-YL	12	1
+04456c	スパーク	Spark	8	1
+044578	ワイド⇒⇔	Wide-GR	10	1
+044584	ワイド∨¬	Wide-YL	10	1
+0445c0	ワイド	Wide	6	1
+0445c8	ヘビィ⇒⇔	Heavy-GR	10	1
+0445d4	ヘビィ∨¬	Heavy-YL	10	1
+044610	ヘビィ	Heavy	6	1
+044618	バランス⇒⇔	Balance-GR	12	1
+044628	バランス∨¬	Balance-YL	12	1
+044678	バランス	Balance	8	1
+044684	エイトバランス⇒⇔	Eight Balance-GR	18	1
+044698	エイトバランス∨¬	Eight Balance-YL	18	1
+0446fc	エイトバランス	Eight Balance	14	1
+04470c	エイトヘビィ⇒⇔	Eight Heavy-GR	16	1
+044720	エイトヘビィ∨¬	Eight Heavy-YL	16	1
+044784	エイトヘビィ	Eight Heavy	12	1
+044794	エイトワイド⇒⇔	Eight Wide-GR	16	1
+0447a8	エイトワイド∨¬	Eight Wide-YL	16	1
+04480c	エイトワイド	Eight Wide	12	1
+04481c	ウイングディフェンス	Esc. Asas	10	1
+044834	ウイングシャドー	Sombra Asa	10	1
+044848	バーニングウイング	Asa Chama	10	2
+04485c	バーニングクロー	Garra Fogo	10	1
+044870	オーバーバーン	Overburn	10	1
+044880	モンキーガード	Def.Macaco	10	1
+044890	ドランクシャドー	Som.Bêbada	10	1
+0448a4	ドランクモンキーＡＴＫ	Macaco Atq	10	2
+0448bc	ドランクモンキーパンチ	Soco Ébrio	10	1
+0448d4	ドランキーシュート	Lanç.Ébrio	10	1
+0448e8	キャティーミラージュ	Mir.Felina	10	1
+044900	キャティーラッシュ	Inv.Felina	10	2
+044914	キャティーバイツ	Mordida	10	1
+044928	キャティーシュート	Lanç.Gato	10	1
+04493c	ー	-	10	1
+044940	レオシャドー	Somb.Leão	10	1
+044950	ダークライトニング	Raio Negro	10	2
+044964	ライトニングシュート	Lanç.Raio	10	1
+04497c	リオートディフェンス	Def. Gelo	10	1
+044994	サバイバルダンス	Sobrevida	10	1
+0449a8	ヴァイナローグ	Vinarog	10	2
+0449b8	ブリザローグ	Blizzarog	10	1
+0449c8	グラートシュート	Granizo	10	1
+0449dc	ウイングダガー	Adaga Asa	10	2
+0449ec	ウイングタイフーン	Tufão Asa	10	1
+044a00	ウイングリッパー	Asa Lâmina	10	1
+044a14	ハリケーンミキサー	Furacão	10	1
+044a28	キャノンボンバー	Canhonaço	10	2
+044a3c	キャノンボールアッパー	Ganch.Bala	10	1
+044a54	キャノンボールシュート	Lanç.Bala	10	1
+044a6c	スーパーエスケイプ	Super Fuga	10	3
+044a80	シャドーアタック	Atq.Sombra	10	2
+044a94	アキラガード	Def. Akira	10	1
+044aa4	アキラスペシャル	Esp. Akira	10	2
+044ab8	スーパーダンク	Enterrada	10	1
+044ac8	ビートスパイラル	BeatSpiral	10	1
+044adc	ドラシエルブロック	Bloqueio	10	1
+044af0	ウエーブゲート	Port.Onda	10	2
+044b00	ウエーブシュート	Lanç.Onda	10	1
+044b14	タイガーディフェンス	Def. Tigre	10	1
+044b2c	ドライガーシャドー	Som.Driger	10	1
+044b40	タイガーファング	Pres.Tigre	10	1
+044b54	タイガークロー	Gar.Tigre	10	3
+044b64	タイガーシュート	Lanç.Tigre	10	1
+044b78	ファイヤーシャドー	Somb.Fogo	10	1
+044b8c	ファイヤーアロー	Flech.Fogo	10	2
+044ba0	スピンファイヤーボム	Bomba Fogo	10	1
+044bb8	ファイヤーシュート	Lanç.Fogo	10	1
+044bcc	バニシングシャドー	Somb.Fant.	10	1
+044be0	ストームアタック	Tempestade	10	2
+044bf4	バニシングストーム	Tormenta	10	1
+044c08	ストームシュート	Lanç.Temp.	10	1
+044c1c	スクリューシュート	Parafuso	10	1
+044c30	スパークバリアー	Barreira	10	1
+044c44	ガード	Defesa	10	15
+044c4c	サンダーサバイヴ	Esq.Trovão	10	1
+044c60	かいひ	Evasão	10	15
+044c68	サンダークランチ	Mord.Trov.	10	2
+044c7c	サンダーサーベル	Sab.Trovão	10	1
+044c90	スーパーアタック	Super Atq.	10	15
+044ca4	ジャンプアタック	Atq. Salto	10	15
+044cb8	アタック	Ataque	10	29
+044cc8	スパークシュート	Faísca	10	1
+044cdc	シュート	Lançar	10	15
+044ce8	ジッチャン	Vovô	10	1
+044cfc	だいてんじ	Dickinson	10	1
+044d08	ひるた	Hiruta	6	1
+044d10	ヒルタ	Hiruta	6	1
+044d18	すずか	Suzuka	6	1
+044d20	スズカ	Suzuka	6	1
+044d28	つくば	Tukuba	6	1
+044d30	ツクバ	Tukuba	6	1
+044d38	ぶれーだーＤＪ	DJ Blader	14	1
+044d48	きょうじゅ	Kenny	10	1
+044d54	まさむね	Masamune	8	1
+044d60	あもう・かおる	Kaoru Amou	14	1
+044d70	かおる	Kaoru	6	1
+044d78	きき	Kev	4	1
+044d80	まお	Mari	4	1
+044d88	らい	Lee	4	1
+044d90	ゆーり	Tala	6	1
+044d98	らるふ	Robert	6	1
+044da0	まいける	Michael	8	1
+044dac	せーいち	Seiichi	8	1

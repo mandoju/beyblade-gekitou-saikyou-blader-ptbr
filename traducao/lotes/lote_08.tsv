@@ -1,0 +1,220 @@
+id	japones	portugues
+2:628	<rosto:6>　<espera:30><p><rosto:6>おおっとキキ君っ！？<n>あれをやるのかぁっ！<espera:60><p><rosto:0>これできめるぜっ！<espera:100><p><rosto:0>クレイジーアタックッ！	<rosto:6>　<espera:30><p><rosto:6>Opa, Kevin?!<n>Usará aquilo!<espera:60><p><rosto:0>Agora acaba!<espera:100><p><rosto:0>Ataque Maluco!!
+2:629	<rosto:4>　<espera:30><p><rosto:4>おおっっと！　キキ君の<n>カウンター攻撃だっ！<espera:60><p><rosto:0>これできめるぜっ！<espera:100><p><rosto:0>クレイジーアタックッ！	<rosto:4>　<espera:30><p><rosto:4>Opa! Contra-ataque<n>do Kevin!<espera:60><p><rosto:0>Agora acaba!<espera:100><p><rosto:0>Ataque Maluco!!
+2:630	<rosto:0>　<espera:30><p><rosto:0>シュート<n>パターン１	<rosto:0>　<espera:30><p><rosto:0>Lanç.<n>padrão 1
+2:631	<rosto:0>　<espera:30><p><rosto:0>シュート<n>パターン２	<rosto:0>　<espera:30><p><rosto:0>Lanç.<n>padrão 2
+2:632	<rosto:0>　<espera:30><p><rosto:0>シュート<n>パターン３	<rosto:0>　<espera:30><p><rosto:0>Lance<n>padrão 3
+2:633	<rosto:0>　<espera:30><p><rosto:0>ペガシオンッ！<n>オーバーバーンだっ！	<rosto:0>　<espera:30><p><rosto:0>Pegasion!<n>É Overburn!
+2:634	<rosto:0>　<espera:30><p><rosto:0>くらえっ！<n>オーバーバーンッ！	<rosto:0>　<espera:30><p><rosto:0>Toma!<n>Overburn!!
+2:635	<rosto:0>　<espera:30><p><rosto:0>ペガシオンッ！<n>オーバーバーンだっ！	<rosto:0>　<espera:30><p><rosto:0>Pegasion!<n>É Overburn!
+2:636	<rosto:0>　<espera:30><p><rosto:0>ひっさつＳ２<n>パターン１	<rosto:0>　<espera:30><p><rosto:0>Esp. S2<n>padrão 1
+2:637	<rosto:0>　<espera:30><p><rosto:0>ひっさつＳ２<n>パターン２	<rosto:0>　<espera:30><p><rosto:0>Esp. S2<n>padrão 2
+2:638	<rosto:0>　<espera:30><p><rosto:0>ひっさつＳ２<n>パターン３	<rosto:0>　<espera:30><p><rosto:0>Esp. S2<n>padrão 3
+2:639	<rosto:0>　<espera:30><p><rosto:0>おれの攻撃をうけてみろ！	<rosto:0>　<espera:30><p><rosto:0>Sinta meu golpe!
+2:640	<rosto:0>　<espera:30><p><rosto:0>おまえの力を<n>ためしてやろう…	<rosto:0>　<espera:30><p><rosto:0>Vejamos<n>sua força…
+2:641	<rosto:0>　<espera:30><p><rosto:0>すぐらくにしてやる…	<rosto:0>　<espera:30><p><rosto:0>Já te acabo…
+2:642	<rosto:0>　<espera:30><p><rosto:0>これでもくらいなっ！	<rosto:0>　<espera:30><p><rosto:0>Toma essa!
+2:643	<rosto:0>　<espera:30><p><rosto:0>ジャンプアタックだっ！	<rosto:0>　<espera:30><p><rosto:0>Ataque Salto!
+2:644	<rosto:0>　<espera:30><p><rosto:0>はばたけっ！<n>ペガシオンッ！	<rosto:0>　<espera:30><p><rosto:0>Voa!<n>Pegasion!
+2:645	<rosto:0>　<espera:30><p><rosto:0>まだまだこれからだっ！	<rosto:0>　<espera:30><p><rosto:0>Agora é que é!
+2:646	<rosto:0>　<espera:30><p><rosto:0>これにたえられるかっ！？	<rosto:0>　<espera:30><p><rosto:0>Aguenta essa!?
+2:647	<rosto:0>　<espera:30><p><rosto:0>スーパーアタックだっ！	<rosto:0>　<espera:30><p><rosto:0>Super Ataque!
+2:648	<rosto:0>　<espera:90><p>いくぜっ！<espera:100><p>バーニングクローッ！	<rosto:0>　<espera:90><p>Vamos lá!<espera:100><p>Flamejante!!
+2:649	<rosto:0>　<espera:90><p>すぐらくにしてやる…<espera:100><p>バーニングクローッ！	<rosto:0>　<espera:90><p>Já te acabo…<espera:100><p>Flamejante!!
+2:650	<rosto:0>　<espera:90><p>これでもくらいなっ！<espera:100><p>バーニングクローッ！	<rosto:0>　<espera:90><p>Toma essa!<espera:100><p>Flamejante!!
+2:651	<rosto:0>　<espera:90><p>こいつにたえられるかっ！<espera:170><p>ペガシオンッ！<espera:180><p>死のつばさっ！<n>バーニングウイングッ！<espera:130><p>いけぇーっ！	<rosto:0>　<espera:90><p>Aguenta essa!<espera:170><p>Pegasion!<espera:180><p>Morte!<n>Asa Flamejante!!<espera:130><p>Vaaai!!
+2:652	<rosto:0>　<espera:90><p>これでおわりだ…<espera:170><p>ペガシオンッ！<espera:180><p>死のつばさっ！<n>バーニングウイングッ！<espera:130><p>いけぇーっ！	<rosto:0>　<espera:90><p>É o fim…<espera:170><p>Pegasion!<espera:180><p>Morte!<n>Asa Flamejante!!<espera:130><p>Vaaai!!
+2:653	<rosto:0>　<espera:90><p>すぐらくにしてやる…<espera:170><p>ペガシオンッ！<espera:180><p>死のつばさっ！<n>バーニングウイングッ！<espera:130><p>いけぇーっ！	<rosto:0>　<espera:90><p>Já te acabo…<espera:170><p>Pegasion!<espera:180><p>Morte!<n>Asa Flamejante!!<espera:130><p>Vaaai!!
+2:654	<rosto:0>　<espera:120><p>ひっさつ３−顔カットイン<n>パターン１<espera:180><p>ひっさつ３−エフェクト発生<n>パターン１	<rosto:0>　<espera:120><p>Esp.3 - rosto<n>padrão 1<espera:180><p>Esp.3 - efeito<n>padrão 1
+2:655	<rosto:0>　<espera:120><p>ひっさつ３−顔カットイン<n>パターン２<espera:180><p>ひっさつ３−エフェクト発生<n>パターン２	<rosto:0>　<espera:120><p>Esp.3 - rosto<n>padrão 2<espera:180><p>Esp.3 - efeito<n>padrão 2
+2:656	<rosto:0>　<espera:120><p>ひっさつ３−顔カットイン<n>パターン３<espera:180><p>ひっさつ３−エフェクト発生<n>パターン３	<rosto:0>　<espera:120><p>Esp.3 - rosto<n>padrão 3<espera:180><p>Esp.3 - efeito<n>padrão 3
+2:657	<rosto:0>いい攻撃だっ！<n>だがふみこみがたりん！！	<rosto:0>Bom golpe!<n>Faltou garra!!
+2:658	<rosto:0>ふんっ…<n>くだらんな…	<rosto:0>Hunf…<n>Patético…
+2:659	<rosto:0>どこを見ているっ！<n>おれはここだっ！	<rosto:0>Olhe bem!<n>Eu tô aqui!
+2:660	<rosto:0>いい攻撃だっ！<n>だがふみこみがたりん！！	<rosto:0>Bom golpe!<n>Faltou garra!!
+2:661	<rosto:0>ふんっ…<n>くだらんな…	<rosto:0>Hunf…<n>Patético…
+2:662	<rosto:0>どこを見ているっ！<n>おれはここだっ！	<rosto:0>Olhe bem!<n>Eu tô aqui!
+2:663	<rosto:0>クッ…<n>おれとしたことが…	<rosto:0>Argh…<n>Que vacilo…
+2:664	<rosto:0>おれに攻撃を<n>あてるだとっ！？	<rosto:0>Você me<n>acertou!?
+2:665	<rosto:0>ちっ…<n>ゆだんしたな…	<rosto:0>Tsc…<n>Vacilei…
+2:666	<rosto:0>ウイングガードッ！	<rosto:0>Defesa Asas!
+2:667	<rosto:0>そんな攻撃など<n>つうようせんっ！	<rosto:0>Isso não<n>me afeta!
+2:668	<rosto:0>ウイングガードッ！	<rosto:0>Defesa Asas!
+2:669	<rosto:3>　<espera:30><p><rosto:3>このタイミングでカオル君<n>のカウンター攻撃だっ！<espera:40><p><rosto:0>おれの攻撃をうけてみろ！	<rosto:3>　<espera:30><p><rosto:3>Kaoru contra-ataca<n>nessa hora!<espera:40><p><rosto:0>Sinta meu golpe!
+2:670	<rosto:4>　<espera:30><p><rosto:4>カオル君っ！？<n>いったいどうするんだぁ？<espera:40><p><rosto:0>おまえの力を<n>ためしてやろう…	<rosto:4>　<espera:30><p><rosto:4>Kaoru!?<n>O que ele fará?<espera:40><p><rosto:0>Vejamos<n>sua força…
+2:671	<rosto:6>　<espera:30><p><rosto:6>おおっっと！　カオル君の<n>カウンター攻撃だっ！<espera:40><p><rosto:0>すぐらくにしてやる…	<rosto:6>　<espera:30><p><rosto:6>Opa! Contra-ataque<n>do Kaoru!<espera:40><p><rosto:0>Já te acabo…
+2:672	<rosto:3>　<espera:30><p><rosto:3>カオル君っ！？<n>いったいどうするんだぁ？<espera:60><p><rosto:0>こいつにたえられるかっ！<espera:170><p><rosto:0>ペガシオンッ！<espera:180><p><rosto:0>死のつばさっ！<n>バーニングウイングッ！<espera:130><p><rosto:0>いけぇーっ！	<rosto:3>　<espera:30><p><rosto:3>Kaoru!?<n>O que ele fará?<espera:60><p><rosto:0>Aguenta essa!?<espera:170><p><rosto:0>Pegasion!<espera:180><p><rosto:0>Morte!<n>Asa Flamejante!!<espera:130><p><rosto:0>Vaaai!!
+2:673	<rosto:4>　<espera:30><p><rosto:4>おおっっと！　カオル君の<n>カウンター攻撃だっ！<espera:60><p><rosto:0>これでおわりだ…<espera:170><p><rosto:0>ペガシオンッ！<espera:180><p><rosto:0>死のつばさっ！<n>バーニングウイングッ！<espera:130><p><rosto:0>いけぇーっ！	<rosto:4>　<espera:30><p><rosto:4>Opa! Contra-ataque<n>do Kaoru!<espera:60><p><rosto:0>É o fim…<espera:170><p><rosto:0>Pegasion!<espera:180><p><rosto:0>Morte!<n>Asa Flamejante!!<espera:130><p><rosto:0>Vaaai!!
+2:674	<rosto:6>　<espera:30><p><rosto:6>まさかカオル君！？<n>あれをやるのかぁっ！？<espera:60><p><rosto:0>すぐらくにしてやる…<espera:170><p><rosto:0>ペガシオンッ！<espera:180><p><rosto:0>死のつばさっ！<n>バーニングウイングッ！<espera:130><p><rosto:0>いけぇーっ！	<rosto:6>　<espera:30><p><rosto:6>Kaoru!?<n>Vai usar aquilo!?<espera:60><p><rosto:0>Já te acabo…<espera:170><p><rosto:0>Pegasion!<espera:180><p><rosto:0>Morte!<n>Asa Flamejante!!<espera:130><p><rosto:0>Vaaai!!
+2:675	<rosto:0>よ〜しっ！<n>おいらの力をみせちゃうぞ	<rosto:0>Beleza!<n>Olha meu poder
+2:676	<rosto:0>おいらだって<n>つよいんだぞぉっ！	<rosto:0>Eu também<n>sou forte!
+2:677	<rosto:0>みんなを<n>おどろかせてやるんだっ！	<rosto:0>Vou chocar<n>a galera!
+2:678	<rosto:0>きあいバッチリ<n>ぜんかいでいこうぜっ！	<rosto:0>Tô no pique!<n>Com tudo!
+2:679	<rosto:0>どうする！？<n>ドラグーン！	<rosto:0>E aí!?<n>Dragoon!
+2:680	<rosto:0>いくぞっ！<n>ドラグーン！	<rosto:0>Vamos!<n>Dragoon!
+2:681	<rosto:0>ドランザー！<n>あれをつかうぞっ！	<rosto:0>Dranzer!<n>Usa aquilo!
+2:682	<rosto:0>さて…<n>どうする？	<rosto:0>Bem…<n>E agora?
+2:683	<rosto:0>さて…<n>どうする？	<rosto:0>Bem…<n>E agora?
+2:684	<rosto:0>どうする！？<n>ドライガー！？	<rosto:0>E agora!?<n>Driger!?
+2:685	<rosto:0>ドライガー！<n>あれでいくぞっ！	<rosto:0>Driger!<n>Com aquilo!
+2:686	<rosto:0>しんちょうに<n>いくぞっ！	<rosto:0>Vamos<n>com calma!
+2:687	<rosto:0>イエスッ！<n>これできまりだネっ！	<rosto:0>Yes!<n>Tá no papo!
+2:688	<rosto:0>ドラシエルッ！<n>レッツゴーッ！	<rosto:0>Draciel!<n>Let's go!
+2:689	<rosto:0>イエスッ！<n>これできまりだネっ！	<rosto:0>Yes!<n>Tá no papo!
+2:690	<rosto:0>いってぇ〜<n>こっ！　こうさんだい！	<rosto:0>Aiii…<n>E-eu me rendo!
+2:691	<rosto:0>うわわわっ！<n>やられちゃったっ…	<rosto:0>Uaaah!<n>Me pegaram...
+2:692	<rosto:0>いった〜っ！<n>負けちゃったぜっ…	<rosto:0>Aiii!<n>Perdi, cara...
+2:693	<rosto:0>うわっ！<n>やられたっ！？	<rosto:0>Uah!<n>Me pegou!?
+2:694	<rosto:0>だっ！　だめなのか…<n>ドラグーン！？	<rosto:0>N-não dá...<n>Dragoon!?
+2:695	<rosto:0>なにっ！<n>やられたのかっ！？	<rosto:0>O quê!<n>Me pegou!?
+2:696	<rosto:0>なにっ！？<n>おれが負けるだとっ！？	<rosto:0>O quê!?<n>Eu, perder!?
+2:697	<rosto:0>うわっ！？<n>うかつだったのかっ…	<rosto:0>Uah!?<n>Me descuidei…?
+2:698	<rosto:0>なっ！？<n>なんだとっ！？	<rosto:0>O-o quê!?<n>Como!?
+2:699	<rosto:0>どうやら勝負がついた<n>ようだな	<rosto:0>Parece que<n>acabou
+2:700	<rosto:0>どっ！　どうした！？<n>ドライガー！？	<rosto:0>O-o que foi!?<n>Driger!?
+2:701	<rosto:0>こっ！<n>このおれがっ…	<rosto:0>N-não!<n>Logo eu…
+2:702	<rosto:0>ノーッ！<n>ドラシエルッ！！	<rosto:0>Nooo!<n>Draciel!!
+2:703	<rosto:0>もっ…<n>もうダメネッ…	<rosto:0>N-não…<n>Não dá…
+2:704	<rosto:0>うわぁっ！<n>ドラシエルッ！！	<rosto:0>Uaah!<n>Draciel!!
+2:705	<rosto:0>おわっ！<n>やられたぁ〜	<rosto:0>Uou!<n>Me ferrei~
+2:706	<rosto:0>おわー！<n>だめなのかぁ！？	<rosto:0>Uou!<n>Não deu!?
+2:707	<rosto:0>おわーっ！<n>もうだめだぁっ！	<rosto:0>Uoou!<n>Não aguento!
+2:708	<rosto:0>ちくしょー！<n>負けちまったぜっ…	<rosto:0>Droga!<n>Perdi, cara…
+2:709	<rosto:0>ちくしょー！<n>そんなのずるいぜっ…	<rosto:0>Droga!<n>Que trapaça…
+2:710	<rosto:0>あっちゃーっ！<n>いいのもらっちまったぜ…	<rosto:0>Ai, ai!<n>Essa doeu, cara…
+2:711	<rosto:0>あっあぁっ！<n>やられちゃいました〜	<rosto:0>Ah, aaah!<n>Me pegaram~
+2:712	<rosto:0>うわぁっ！<n>もうだめです！	<rosto:0>Uaah!<n>Já era!
+2:713	<rosto:0>あっあぁっ！<n>負けちゃいました〜	<rosto:0>Ah, aaah!<n>Eu perdi~
+2:714	<rosto:0>シィーット！<n>おれのミステイクだぜっ	<rosto:0>Shoot!<n>Erro meu, cara!
+2:715	<rosto:0>データぶそくだと<n>いうのかっ！？	<rosto:0>Dados não<n>bastaram!?
+2:716	<rosto:0>くそっ！　データが<n>かんぜんではないのか！？	<rosto:0>Droga! Dados<n>incompletos!?
+2:717	<rosto:0>グッ！<n>こんなバカなっ…	<rosto:0>Argh!<n>Absurdo…
+2:718	<rosto:0>こっ…<n>こんなことがっ！？	<rosto:0>N-não…<n>Como pode?
+2:719	<rosto:0>まだだっ！<n>グリフォリオンッ！	<rosto:0>Não!!<n>Gryffolion!
+2:720	<rosto:0>こっ！？<n>こんなことがっ！？	<rosto:0>Q-quê!?<n>Como pode?
+2:721	<rosto:0>おれは<n>みとめないぞっ！	<rosto:0>Eu não<n>aceito!
+2:722	<rosto:0>どうしたっ！<n>ウルボーグッ！！	<rosto:0>Que foi!?<n>Wolborg!!
+2:723	<rosto:0>ガッ！　ガルオンッ！？	<rosto:0>G-Galeon!?
+2:724	<rosto:0>こっ！<n>このおれがっ！？	<rosto:0>N-não!<n>Logo eu!?
+2:725	<rosto:0>こっ…　こんかいは<n>おれの負けだっ…	<rosto:0>D-desta vez…<n>eu perdi…
+2:726	<rosto:0>もっ…<n>もうだめっ…	<rosto:0>N-não…<n>Não dá…
+2:727	<rosto:0>キャーッ！<n>ガルクスッ！	<rosto:0>Aaah!<n>Galux!
+2:728	<rosto:0>わっ…<n>わたしの負けみたいねっ…	<rosto:0>P-parece que<n>perdi…
+2:729	<rosto:0>だめだっ！<n>たえきれないっ！	<rosto:0>Não!<n>Não aguento!
+2:730	<rosto:0>なにっ！<n>おれが負けるだってっ！？	<rosto:0>O quê!<n>Vou perder!?
+2:731	<rosto:0>うわぁぁっ！	<rosto:0>Uaaaah!
+2:732	<rosto:0>　	<rosto:0>　
+2:733	<rosto:0>　	<rosto:0>　
+2:734	<rosto:0>　	<rosto:0>　
+2:735	<rosto:0>おっ…　おまえの<n>どこにそんな力が！？	<rosto:0>Q-que força<n>é essa!?
+2:736	<rosto:0>くっ！<n>おれとしたことがっ…	<rosto:0>Argh!<n>Que vacilo…
+2:737	<rosto:0>なっ…<n>なんだとっ！	<rosto:0>Q-quê…<n>Como é!
+2:738	<rosto:0>いててて…<n>やったなーっ！	<rosto:0>Aiai…<n>Vai ver só!
+2:739	<rosto:0>ちくしょーっ！<n>やったなーっ！	<rosto:0>Droga!<n>Vai ver só!
+2:740	<rosto:0>もーゆるさないぞっ！	<rosto:0>Agora chega!
+2:741	<rosto:0>どうしたっ！<n>ドラグーン！	<rosto:0>Que foi!<n>Dragoon!
+2:742	<rosto:0>なっ！　なんだとっ！	<rosto:0>Q-quê! Como é!
+2:743	<rosto:0>どうしたっ！<n>ドラグーン！	<rosto:0>Que foi!<n>Dragoon!
+2:744	<rosto:0>なにっ！？	<rosto:0>O quê!?
+2:745	<rosto:0>ちぃっ…	<rosto:0>Tsc...
+2:746	<rosto:0>なっ…　なんだとっ！？	<rosto:0>C-como assim!?
+2:747	<rosto:0>ちいっ…　しまったっ！？	<rosto:0>Tsc... Vacilei!?
+2:748	<rosto:0>なにっ！？	<rosto:0>O quê!?
+2:749	<rosto:0>そっ！<n>そうきたかっ！	<rosto:0>A-ah, é assim!
+2:750	<rosto:0>ノーッ！<n>ドラシエルゥ！	<rosto:0>Nooo!<n>Draciel!
+2:751	<rosto:0>こっ！　こんなのっ！<n>よそうがいネッ！	<rosto:0>I-isso eu<n>não esperava!
+2:752	<rosto:0>ゆっ…<n>ゆだんしてたヨ！	<rosto:0>M-me…<n>descuidei!
+2:753	<rosto:0>マッ…<n>マジかよっ！？	<rosto:0>F-fala…<n>sério!?
+2:754	<rosto:0>おれの攻撃が<n>きかないなんて…	<rosto:0>Meu golpe<n>não pega…
+2:755	<rosto:0>おれの攻撃が<n>きかないなんて…	<rosto:0>Meu golpe<n>não pega…
+2:756	<rosto:0>そんなのありかよっ！	<rosto:0>Isso não vale!
+2:757	<rosto:0>フッ…<n>やってくれるぜっ！	<rosto:0>Hmpf…<n>Mandou bem!
+2:758	<rosto:0>いいのもらっちまったぜっ	<rosto:0>Essa doeu, cara!
+2:759	<rosto:0>まっ！　まだですっ！	<rosto:0>A-ainda não!
+2:760	<rosto:0>くっ…<n>がんばりますっ！	<rosto:0>Argh…<n>Vou lutar!
+2:761	<rosto:0>ぼ…<n>ぼく負けそうです！	<rosto:0>E-eu vou<n>perder!
+2:762	<rosto:0>ヒューッ！<n>あじなマネしやがって！	<rosto:0>Uhuu!<n>Jogada esperta!
+2:763	<rosto:0>そうそうっ！<n>ハデにいこうゼッ！	<rosto:0>Isso aí!<n>Com estilo!
+2:764	<rosto:0>ふんっ！<n>そうきたかいっ！	<rosto:0>Hunf!<n>É assim, é?
+2:765	<rosto:0>なるほど…	<rosto:0>Entendo…
+2:766	<rosto:0>つぎはこうはいかんぞっ！	<rosto:0>Não se repete!
+2:767	<rosto:0>なるほど…	<rosto:0>Entendo…
+2:768	<rosto:0>なるほど…<n>おもしろいっ！	<rosto:0>Hm…<n>Interessante!
+2:769	<rosto:0>ダテではないようだなっ！	<rosto:0>Você é<n>dos bons!
+2:770	<rosto:0>ダテではないようだなっ！	<rosto:0>Você é<n>dos bons!
+2:771	<rosto:0>なっ！　なんだとっ！	<rosto:0>Q-quê! Como é!
+2:772	<rosto:0>うち負けるだとっ！？	<rosto:0>Fui superado!?
+2:773	<rosto:0>くっ！<n>きさまっ！	<rosto:0>Argh!<n>Seu...!
+2:774	<rosto:0>なっ！<n>なによーっ！！	<rosto:0>Q-quê!<n>Qual é!!
+2:775	<rosto:0>なによぉ〜！<n>ずるいわよっ！	<rosto:0>Ora!<n>Que trapaça!
+2:776	<rosto:0>いったぁ〜いっ！<n>なにすんのよっ！	<rosto:0>Aiii!<n>Que é isso!
+2:777	<rosto:0>おっ！<n>おれの攻撃がきかないっ？	<rosto:0>M-meu golpe<n>falhou?
+2:778	<rosto:0>やってくれるじゃねーかっ	<rosto:0>Mandou bem, hein
+2:779	<rosto:0>おっ！<n>おれの攻撃がきかないっ？	<rosto:0>M-meu golpe<n>falhou?
+2:780	<rosto:0>	<rosto:0>
+2:781	<rosto:0>	<rosto:0>
+2:782	<rosto:0>	<rosto:0>
+2:783	<rosto:0>なるほど<n>そういうことか…	<rosto:0>Hm, então<n>é isso…
+2:784	<rosto:0>フッ…<n>あじなマネを…	<rosto:0>Hmpf…<n>Esperto…
+2:785	<rosto:0>フッ…<n>あじなマネを…	<rosto:0>Hmpf…<n>Esperto…
+2:786	<rosto:0>いってぇ〜<n>こっ！　こうさんだい！	<rosto:0>Aiii…<n>E-eu me rendo!
+2:787	<rosto:0>うわわわっ！<n>やられちゃったっ…	<rosto:0>Uaaah!<n>Me pegaram...
+2:788	<rosto:0>いった〜っ！<n>負けちゃったぜっ…	<rosto:0>Aiii!<n>Perdi, cara...
+2:789	<rosto:0>うわっ！<n>やられたっ！？	<rosto:0>Uah!<n>Me pegou!?
+2:790	<rosto:0>だっ！　だめなのか…<n>ドラグーン！？	<rosto:0>N-não dá...<n>Dragoon!?
+2:791	<rosto:0>なにっ！<n>やられたのかっ！？	<rosto:0>O quê!<n>Me pegou!?
+2:792	<rosto:0>なにっ！？<n>おれが負けるだとっ！？	<rosto:0>O quê!?<n>Eu, perder!?
+2:793	<rosto:0>うわっ！？<n>うかつだったのかっ…	<rosto:0>Uah!?<n>Me descuidei…?
+2:794	<rosto:0>なっ！？<n>なんだとっ！？	<rosto:0>O-o quê!?<n>Como!?
+2:795	<rosto:0>どうやら勝負がついた<n>ようだな…	<rosto:0>Parece que<n>acabou…
+2:796	<rosto:0>どっ！　どうした！？<n>ドライガー！？	<rosto:0>O-o que foi!?<n>Driger!?
+2:797	<rosto:0>こっ！<n>このおれがっ…	<rosto:0>N-não!<n>Logo eu…
+2:798	<rosto:0>ノーッ！<n>ドラシエルッ！！	<rosto:0>Nooo!<n>Draciel!!
+2:799	<rosto:0>もっ…<n>もうダメネッ…	<rosto:0>N-não…<n>Não dá…
+2:800	<rosto:0>うわぁっ！<n>ドラシエルッ！！	<rosto:0>Uaah!<n>Draciel!!
+2:801	<rosto:0>おわっ！<n>やられたぁ〜	<rosto:0>Uou!<n>Me ferrei~
+2:802	<rosto:0>おわー！<n>だめなのかぁ！？	<rosto:0>Uou!<n>Não deu!?
+2:803	<rosto:0>おわーっ！<n>もうだめだぁっ！	<rosto:0>Uoou!<n>Não aguento!
+2:804	<rosto:0>ぎゃくてんパンチを<n>くらっちまったぜっ！	<rosto:0>Levei um soco<n>de virada!
+2:805	<rosto:0>ちくしょー！<n>そんなのずるいぜっ…	<rosto:0>Droga!<n>Que trapaça…
+2:806	<rosto:0>あっちゃーっ！<n>いいのもらっちまったぜ…	<rosto:0>Ai, ai!<n>Essa doeu, cara…
+2:807	<rosto:0>あっあぁっ！<n>やられちゃいました〜	<rosto:0>Ah, aaah!<n>Me pegaram~
+2:808	<rosto:0>うわぁっ！<n>もうだめです！	<rosto:0>Uaah!<n>Já era!
+2:809	<rosto:0>あっあぁっ！<n>負けちゃいました〜	<rosto:0>Ah, aaah!<n>Eu perdi~
+2:810	<rosto:0>シィーット！<n>おれのミステイクだゼッ	<rosto:0>Shoot!<n>Erro meu, cara!
+2:811	<rosto:0>データぶそくだと<n>いうのかっ！？	<rosto:0>Dados não<n>bastaram!?
+2:812	<rosto:0>くそっ！　データが<n>かんぜんではないのか！？	<rosto:0>Droga! Dados<n>incompletos!?
+2:813	<rosto:0>グッ！<n>こんなバカなっ…	<rosto:0>Argh!<n>Absurdo…
+2:814	<rosto:0>まだだっ！<n>まだおわらんよっ！	<rosto:0>Ainda não!<n>Tô vivo!
+2:815	<rosto:0>まだだっ！<n>グリフォリオンッ！	<rosto:0>Não!!<n>Gryffolion!
+2:816	<rosto:0>こっ！？<n>こんなことがっ！？	<rosto:0>Q-quê!?<n>Como pode?
+2:817	<rosto:0>おれは<n>みとめないぞっ！	<rosto:0>Eu não<n>aceito!
+2:818	<rosto:0>どうしたっ！<n>ウルボーグッ！！	<rosto:0>Que foi!?<n>Wolborg!!
+2:819	<rosto:0>ガッ！　ガルオンッ！？	<rosto:0>G-Galeon!?
+2:820	<rosto:0>こっ！<n>このおれがっ！？	<rosto:0>N-não!<n>Logo eu!?
+2:821	<rosto:0>こっ…　こんかいは<n>おれの負けだっ…	<rosto:0>D-desta vez…<n>eu perdi…
+2:822	<rosto:0>もっ…<n>もうだめっ…	<rosto:0>N-não…<n>Não dá…
+2:823	<rosto:0>キャーッ！<n>ガルクスッ！	<rosto:0>Aaah!<n>Galux!
+2:824	<rosto:0>わっ…<n>わたしの負けみたいねっ…	<rosto:0>P-parece que<n>perdi…
+2:825	<rosto:0>だめだっ！<n>たえきれないっ！	<rosto:0>Não!<n>Não aguento!
+2:826	<rosto:0>なにっ！<n>おれが負けるだってっ！？	<rosto:0>O quê!<n>Vou perder!?
+2:827	<rosto:0>うわぁぁっ！	<rosto:0>Uaaaah!
+2:828	<rosto:0>　	<rosto:0>　
+2:829	<rosto:0>　	<rosto:0>　
+2:830	<rosto:0>　	<rosto:0>　
+2:831	<rosto:0>おっ…　おまえの<n>どこにそんな力が！？	<rosto:0>Q-que força<n>é essa!?
+2:832	<rosto:0>くっ！<n>おれとしたことがっ…	<rosto:0>Argh!<n>Que vacilo…
+2:833	<rosto:0>なっ…<n>なんだとっ！	<rosto:0>Q-quê…<n>Como é!
+2:834	<rosto:4>りょうしゃいっせいに<n>ゴーシュート！！<espera:23><p><rosto:3><N1>∝も<N2>∝も<n>どっちもがんばれよっ！	<rosto:4>Juntos!<n>3, 2, 1… Lançar!<espera:23><p><rosto:3><N1> e <N2>,<n>boa sorte!
+2:835	<rosto:4>あつい戦いのひぶたが<n>きっておとされたぁ！！<espera:23><p><rosto:2><N1>∝が<N2>∝に<n>どう戦うかたのしみだ〜！	<rosto:4>Começa uma batalha<n>quente!!<espera:23><p><rosto:2>Quero ver <N1><n>contra <N2>!
+2:836	<rosto:2>りょうしゃいっせいに<n>ゴーシュート！！<espera:23><p><rosto:3>ふたりともいい試合を<n>きたいしているぞぉ！	<rosto:2>Juntos!<n>3, 2, 1… Lançar!<espera:23><p><rosto:3>Espero uma<n>boa luta!
+2:837	<rosto:4>なんとっ！<N1>∝<n>まさかのシュートミスだぁ〜！<espera:23><p><rosto:5>これはかなり<n>ショボショボだぁ…	<rosto:4>Nossa! <N1><n>errou o lançamento!<espera:23><p><rosto:5>Que lance<n>fraquinho…
+2:838	<rosto:2>なんとっ！<N1>∝<n>まさかのシュートミスだぁ〜！<espera:23><p><rosto:5>これではたたかいに<n>ならないぞぉぉ〜！！	<rosto:2>Nossa! <N1><n>errou o lançamento!<espera:23><p><rosto:5>Assim não<n>tem batalha!!
+2:839	<rosto:5>なにぃ〜！？<N2>∝が<n>シュートミスをしたぞぉ〜！！<espera:23><p><rosto:5>ほんとうにこれで<n>たたかえるのかぁ〜！！	<rosto:5>O quê!? <N2><n>errou o lançamento!!<espera:23><p><rosto:5>Dá pra lutar<n>assim!?
+2:840	<rosto:2>なにぃ〜！？<N2>∝が<n>シュートミスをしたぞぉ〜！！<espera:23><p><rosto:5>ほんとうにこれで<n>たたかえるのかぁ〜！！	<rosto:2>O quê!? <N2><n>errou o lançamento!!<espera:23><p><rosto:5>Dá pra lutar<n>assim!?
+2:841	<rosto:6>おぉ〜っとぉぉっ！！<espera:23><p><rosto:4>りょうしゃいっせいに<n>シュートミスゥッ！！<espera:23><p><rosto:5>これではまったく<n>話にならないぞぉ〜！！	<rosto:6>Oooopa!!<espera:23><p><rosto:4>Os dois erraram<n>o lance!!<espera:23><p><rosto:5>Assim não<n>tem conversa!!
+2:842	<rosto:2>まだまだ勝負は<n>これからだぁ〜！<espera:23><p><rosto:3>ふたりとも<n>がんばってくれよぉ〜！	<rosto:2>A luta mal<n>começou!<espera:23><p><rosto:3>Força aí,<n>vocês dois!
+2:843	<rosto:6><N1>∝！？<n>そろそろ本気をださないと<espera:23><p><rosto:6>やられてしまうぞぉ〜！！	<rosto:6><N1>!?<n>Se não pegar firme<espera:23><p><rosto:6>vai perder!!
+2:844	<rosto:3>勝負ありぃぃー！！<n>ふたりともよくがんばった<espera:23><p><rosto:4>すばらしい<n>バトルだったぞぉ〜！！	<rosto:3>Acabou!!<n>Os dois foram bem<espera:23><p><rosto:4>Que batalha<n>incrível!
+2:845	<rosto:3>よ〜しっ！そこまでだぁ！<n>いいバトルだったぞぉっ！	<rosto:3>Muito bem! Acabou!<n>Que batalha!
+2:846	<rosto:2>　	<rosto:2>　

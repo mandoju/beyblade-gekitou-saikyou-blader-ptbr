@@ -1,0 +1,24 @@
+# ROMs, saves e estados: NUNCA vão para o repositório
+*.gba
+*.gb
+*.gbc
+*.sav
+*.ss[0-9]
+*.dmg
+rom/
+build/
+
+# Imagens extraídas da ROM (material do jogo) e prints de teste
+traducao/screens/
+traducao/fonte/
+traducao/graficos/
+*.png
+
+# Binários de terceiros (baixe à parte, veja o README)
+traducao/ferramentas/core/
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
