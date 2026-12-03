@@ -8,6 +8,7 @@ Confere, para cada fala com 'portugues' preenchido:
   - termina do mesmo jeito que o japonês (com <w> ou sem);
   - no máximo 22 letras por linha (<N1>/<N2> contam como 8);
   - no máximo 2 linhas por página (um único <n> entre dois <p>);
+  - <rosto:N> só no começo da linha (depois de texto, estragaria a fala da história);
   - só letras que existem na fonte.
 Sai com código 1 se houver erro.
 """
@@ -50,6 +51,11 @@ def validar(rom, jp, pt):
             vis = TAG.sub('', re.sub(r'<N\d>', 'X' * 8, l))
             if len(vis) > tx.LIMITE_LINHA:
                 erros.append('linha com %d letras (máx. %d): "%s"' % (len(vis), tx.LIMITE_LINHA, vis))
+            # StoryMsg_WriteLine: linha > 13 letras passa do buf[28] e cobre as saídas do rosto;
+            # um <rosto> depois de texto na mesma linha apagaria o fim dela (docs/NOTAS_BEYBLADE.md)
+            m = re.search(r'<rosto', l)
+            if m and TAG.sub('', l[:m.start()]).strip():
+                erros.append('<rosto> no meio da linha (só no começo): "%s"' % TAG.sub('', l))
     for ch in sorted(set(TAG.sub('', pt))):
         if ch in (' ', '　'):
             continue

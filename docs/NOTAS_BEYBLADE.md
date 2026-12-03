@@ -25,6 +25,11 @@ python3 check.py           # junta os lotes e valida
   (848 entradas). Offsets u32 relativos à base do pacote.
 - Texto novo vai a partir de `0x340000` (dados originais terminam em `0x339110`).
 - Caixa de diálogo: 22 letras/linha, 2 linhas/página. Falas sem `<w>` fecham sozinhas → regra de tempo.
+  - Teto duro das falas da história: **25 letras**. `StoryMsg_WriteLine` (0x0800FA98) monta a linha
+    num `buf[28]` na pilha (sp+0x0C), 2 bytes por letra + 2 de fim. Com 22 letras (46 bytes) ele passa
+    do buffer, mas só por cima das saídas do `Character_GetMsgFaceGfx` (sp+0x28–0x3F), que só valem
+    dentro do `<rosto>` — inofensivo enquanto nenhum `<rosto>` vier no meio da linha (hoje: nenhum).
+    Com 26+ letras sobrescreve `flag`/`vram` (sp+0x40/0x44) e a fala quebra.
 
 ## Fonte e código
 
