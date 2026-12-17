@@ -41,10 +41,10 @@ id	japones	portugues	limite	ponteiros
 0421a4	ドランザー	Dranzer	10	1
 0421b0	カイ	Kai	4	2
 0421b8	ヒワタリ・カイ	Kai Hiwatari	14	2
-0421c8	ドラグーン	Dragoon	10	1
+0421c8	ドラグーン	Dragoon 	10	1
 0421d4	タカオ	Tyson	6	2
-0421dc	キノミヤ・タカオ	Tyson Granger	16	2
-0421f0	Ａドラグーン	A. Dragoon	12	1
+0421dc	キノミヤ・タカオ	Tyson G.	16	2
+0421f0	Ａドラグーン	ADragoon	12	1
 042200	ダイチ	Daichi	6	2
 042208	スメラギ・ダイチ	Daichi S	8	2
 04221c	ドランザーシューターＤＸ	Dranzer Shooter DX	24	1
@@ -854,7 +854,7 @@ id	japones	portugues	limite	ponteiros
 04685c	カスタム　　なまえ　　ぶんかい	Cust  Nome Desm	15	1
 04687c	ブースターをぶんかいしますか？	Desmonta isso?	15	1
 04689c	　　　は　い　　いいえ　　　　	   Sim  Não    	15	1
-0468bc	どのパーツをカスタムしますか？	Qual peça?	15	1
+0468bc	どのパーツをカスタムしますか？	Qual peça?     	15	1
 0468f0	　　ベイブレード・セレクト　　	 Escolha o Bey 	15	1
 046970	　ベイブレード・セッティング　	Montar Beyblade	15	1
 046a1c	ベイブレードずかん	Catálogo	9	1

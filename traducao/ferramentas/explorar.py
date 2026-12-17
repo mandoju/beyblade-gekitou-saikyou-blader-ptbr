@@ -41,6 +41,9 @@ ROTAS = {
     'luta_longa': ['A*11', 'espera:120'] + ['A*8', 'espera:120'] * 40,
     'boot:novo': ['espera:60', 'START', 'espera:60', 'A', 'espera:60', 'RIGHT', 'espera:20', 'A',
                   'espera:60', 'LEFT', 'A', 'espera:90'] + ['A', 'espera:40'] * 24,
+    # seleção de personagem do jogo novo: passa por todos (nome e Bit trocam no mesmo lugar)
+    'boot:selecao': ['espera:60', 'START', 'espera:60', 'A', 'espera:60', 'RIGHT', 'espera:20', 'A',
+                     'espera:60', 'LEFT', 'A', 'espera:90'] + ['RIGHT', 'espera:30', 'LEFT', 'espera:30'] * 3,
     'luta': ['A*11', 'espera:120'] + ['A*3', 'espera:60'] * 22,
 }
 
