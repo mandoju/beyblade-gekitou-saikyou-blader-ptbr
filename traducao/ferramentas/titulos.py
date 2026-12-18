@@ -48,7 +48,8 @@ NOMES = {1792: 'Daichi', 1796: 'Tyson', 1800: 'Kai', 1804: 'Ray', 1808: 'Max', 1
          1836: 'Lee', 1840: 'Mariah', 1844: 'Kevin', 1848: 'Capanga', 1852: 'Kaoru',
          1856: 'Masamune'}
 GROSSO = {k: [(0, 8, v, AMARELO)] for k, v in NOMES.items()}
-SUBTITULO = dict(contorno=8, degrade=(1, 1, 1, 2, 1, 1, 3, 1, 1, 2, 1, 1, 4, 1, 1), brilho=None)
+SUBTITULO = dict(contorno=8, degrade=(1, 1, 1, 2, 1, 1, 3, 1, 1, 2, 1, 1, 4, 1, 1), brilho=None,
+                 inteiro=True, alinhar='centro')
 GROSSO[2741] = [(0, 16, 'O Blader Mais Forte!', SUBTITULO)]
 GROSSO[1860] = [(0, 8, 'Player I', AZUL), (8, 8, 'Player II', LARANJA), (16, 6, 'Enemy', LARANJA)]
 
@@ -102,11 +103,11 @@ ATLAS = {
 }
 
 
-def texto_grosso(texto, largura_px, alt_max=13, ref=None):
+def texto_grosso(texto, largura_px, alt_max=13, ref=None, inteiro=False):
     """Maior tamanho de fonte que cabe SEM redimensionar (pixels nítidos)."""
     for fonte in ('Arial Narrow Bold Italic.ttf', 'Impact.ttf'):
         for tam in range(18, 8, -1):
-            n = fg.nucleo(texto, fonte, tam, 99, ref=ref)
+            n = fg.nucleo(texto, fonte, tam, 99, ref=ref, inteiro=inteiro)
             if len(n) <= alt_max and len(n[0]) + 2 <= largura_px:
                 return n
     raise ValueError('não cabe: %r' % texto)
@@ -117,7 +118,9 @@ def redesenhar_grosso(img, edicoes):
     px = g.pixels(img)
     for tx, n, texto, est in edicoes:
         x0, W = tx * 8, n * 8
-        nova = fg.estilizar(texto_grosso(texto, W), W, 16, **est)
+        est = dict(est)
+        inteiro = est.pop('inteiro', False)
+        nova = fg.estilizar(texto_grosso(texto, W, inteiro=inteiro), W, 16, **est)
         for y in range(16):
             for x in range(W):
                 px[y][x0 + x] = nova[y][x]
@@ -556,3 +559,28 @@ def aplicar(rom, original, montador, pf):
     _aplicar_antigo6(rom, original, montador, pf)
     _grava(rom, original, montador, 1640, redesenhar_medidor(g.recurso(original, 1640)))
     print('medidor de lançamento redesenhado')
+
+
+# ---- subtítulo da tela de título (gráfico 2741, sprites do recurso 2743) -----
+# No japonês os 5 sprites do subtítulo (PAT sem compressão, posições absolutas na tela) deixam um
+# buraco de 3 px entre o de 8 px (colunas de tile 0-4 em x 53-92) e o seguinte (colunas 5-8 em x 96):
+# o "O Blader Mais Forte!", desenhado contínuo nas 16 colunas, saía partido ("O B lad er"). Os três
+# sprites da direita vão 3 px para a esquerda e as 16 colunas viram uma faixa contínua (x 53-180).
+SUBTITULO_SPRITES = 2743
+SUBTITULO_X = ((0x62, 0x98, 0x95), (0x72, 0x80, 0x7D), (0x82, 0x60, 0x5D))   # (deslocamento, japonês, novo)
+
+
+def aplicar_subtitulo(rom, original):
+    a, raw = g.recurso_bruto(original, SUBTITULO_SPRITES)
+    assert raw is None and bytes(original[a:a + 4]) == b'PAT\0'   # sem compressão: corrige no lugar
+    for off, jp, novo in SUBTITULO_X:
+        assert struct.unpack_from('<h', original, a + off)[0] == jp
+        struct.pack_into('<h', rom, a + off, novo)
+
+
+_aplicar_antigo7 = aplicar
+
+
+def aplicar(rom, original, montador, pf):
+    _aplicar_antigo7(rom, original, montador, pf)
+    aplicar_subtitulo(rom, original)

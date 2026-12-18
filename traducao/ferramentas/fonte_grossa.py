@@ -7,15 +7,18 @@ import os
 FONTES = os.environ.get('FONTES_TTF', '/System/Library/Fonts/Supplemental/').rstrip('/') + '/'
 
 
-def nucleo(texto, fonte='Arial Narrow Bold Italic.ttf', tam=15, alt_max=13, espaco=0, ref=None):
+def nucleo(texto, fonte='Arial Narrow Bold Italic.ttf', tam=15, alt_max=13, espaco=0, ref=None, inteiro=False):
     """ref: texto de referência para a altura (ex.: 'ÁHgy'); assim palavras com e sem
-    acento saem do mesmo tamanho."""
+    acento saem do mesmo tamanho. inteiro: desenha o texto de uma vez (com o kerning da fonte) em vez
+    de letra por letra; no itálico, letra por letra deixa buracos (o 'B l' de 'Blader')."""
     f = ImageFont.truetype(FONTES + fonte, tam)
     im = Image.new('L', (len(texto) * tam * 2 + 8, tam * 2), 0)
     d = ImageDraw.Draw(im)
     d.fontmode = '1'                       # sem anti-aliasing
     x = 2
-    for ch in texto:
+    if inteiro:
+        d.text((x, 0), texto, font=f, fill=255)
+    for ch in ('' if inteiro else texto):
         d.text((x, 0), ch, font=f, fill=255)
         x += int(d.textlength(ch, font=f)) + espaco
     bb = im.getbbox()
