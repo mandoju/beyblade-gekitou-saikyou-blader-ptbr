@@ -1,0 +1,105 @@
+id	completo	copia	onde
+041fb4	Kids Dragoon	1	nome padrão da bey 1 (vai para o save): Status Bey, Custom, escolha da bey
+041fc8	Booster 2	1	nome padrão (save)
+041fd8	Booster 3	1	nome padrão (save)
+041fe8	Booster 4	1	nome padrão (save)
+041ff8	Booster 5	1	nome padrão (save)
+046ec0	Kids Dragoon	1	nome padrão (tabela de depuração / reset)
+046ed4	Draciel S	1	nome padrão (save)
+046ee4	Driger S	1	nome padrão (save)
+046ef4	Dranzer S	1	nome padrão (save)
+046f04	Dragoon S	1	nome padrão (save)
+046f14	Booster 5	1	nome padrão (save, Menu_ResetBeySlot)
+046f24	Booster 4	1	nome padrão (save)
+046f34	Booster 3	1	nome padrão (save)
+046f44	Booster 2	1	nome padrão (save)
+046f54	Booster 1	1	nome padrão (save)
+0420a0	Kiyoshi	0	nome curto
+0421dc	Tyson Granger	0	nome completo: Personagem (embaixo do retrato, em 2 linhas)
+042208	Daichi Sumeragi	0	nome completo: Personagem (embaixo do retrato, em 2 linhas)
+0421f0	A-Dragoon	0	bit do Daichi: Personagem, Desafiador, seleção
+04481c	Escudo de Asas	0	golpe (Personagem pág. 2, menu de golpes da batalha)
+044834	Sombra Alada	0	golpe
+044848	Asa Flamejante	0	golpe
+04485c	Garra de Fogo	0	golpe
+044880	Defesa do Macaco	0	golpe
+044890	Sombra Bêbada	0	golpe
+0448a4	Ataque Bêbado	0	golpe
+0448bc	Soco Bêbado	0	golpe
+0448d4	Lance Bêbado	0	lançamento especial
+0448e8	Miragem Felina	0	golpe
+044900	Investida Felina	0	golpe
+044914	Mordida Felina	0	golpe
+044928	Lance Felino	0	lançamento especial
+044940	Sombra do Leão	0	golpe
+044964	Lance Relâmpago	0	lançamento especial
+04497c	Defesa de Gelo	0	golpe
+044994	Dança da Vida	0	golpe
+0449c8	Lance Granizo	0	lançamento especial
+0449dc	Adaga Alada	0	golpe
+0449ec	Tufão Alado	0	golpe
+044a00	Asa Cortante	0	golpe
+044a14	Tufão Giratório	0	golpe
+044a3c	Gancho Canhão	0	golpe
+044a54	Lance Canhão	0	lançamento especial
+044a80	Ataque Sombra	0	golpe
+044a94	Defesa Akira	0	golpe
+044aa4	Especial Akira	0	golpe
+044ac8	Beat Spiral	0	golpe
+044adc	Bloqueio Draciel	0	golpe
+044af0	Portal da Onda	0	golpe
+044b00	Lance da Onda	0	lançamento especial
+044b14	Defesa do Tigre	0	golpe
+044b2c	Sombra do Driger	0	golpe
+044b40	Presa do Tigre	0	golpe
+044b54	Garra do Tigre	0	golpe
+044b64	Lance do Tigre	0	lançamento especial
+044b78	Sombra de Fogo	0	golpe
+044b8c	Flecha de Fogo	0	golpe
+044ba0	Bomba de Fogo	0	golpe
+044bb8	Lance de Fogo	0	lançamento especial
+044bcc	Sombra Fantasma	0	golpe
+044be0	Ataque Tormenta	0	golpe
+044bf4	Tormenta Sombria	0	golpe
+044c08	Lance Tormenta	0	lançamento especial
+044c1c	Lance Parafuso	0	lançamento especial
+044c30	Barreira Faísca	0	golpe
+044c4c	Esquiva Trovão	0	golpe
+044c68	Mordida Trovão	0	golpe
+044c7c	Sabre do Trovão	0	golpe
+044c90	Super Ataque	0	golpe
+044ca4	Ataque com Salto	0	golpe
+044cc8	Lance Faísca	0	lançamento especial
+046600	Contra-ataque	0	menu de golpes da batalha
+046618	Resistência	0	tipo da bey (Personagem)
+046624	Velocidade	0	tipo da bey
+046630	Equilíbrio	0	tipo da bey
+04663c	Ataque	0	tipo da bey
+04666c	Nível	0	Personagem: rótulo
+04667c	Tipo	0	Personagem: rótulo
+04668c	Bit	0	Personagem: rótulo
+04669c	Power	0	Personagem: rótulo (パワー, palavra inglesa)
+0466ac	Sync	0	Personagem: rótulo (シンクロ, palavra inglesa)
+0466bc	Experiência	0	Personagem: rótulo
+0466dc	Lances Especiais	0	Personagem pág. 2: título
+0466fc	Golpes Especiais	0	Personagem pág. 2: título
+0467f0	Desmontar	0	Custom: item do menu (cinza)
+0467fc	Escolha o Booster	0	Custom: instrução (linha de 17 letras no port)
+04681c	Booster:	0	Custom
+04685c	Custom  Nome  Desmontar	0	Custom: menu (3 itens)
+046d88	←→:Escolher	0	Shooter: ajuda
+046d98	A:Confirmar	0	Shooter: ajuda
+046dc0	Power:	0	Shooter
+046dd0	Sync:	0	Shooter
+046f74	Bit:	0	seleção de personagem
+046f80	Nível:	0	seleção de personagem
+046f8c	Power:	0	seleção de personagem
+046f98	Sync:	0	seleção de personagem
+04539c	Ataque e defesa	0	Catálogo: descrição (17 letras, como no GBA)
+0453b4	Feito para defesa	0	Catálogo: descrição
+045474	Ataque e defesa	0	Catálogo: descrição
+04568c	Ataque e defesa	0	Catálogo: descrição
+045a30	Feita para mudar	0	Catálogo: descrição
+045e4c	Ataque e defesa	0	Catálogo: descrição
+044eb4	Tetsuma Yoshida	0	créditos (no GBA "T. Yoshida")
+045188	Yoshinori Yamagishi	0	créditos (no GBA "Y. Yamagishi")

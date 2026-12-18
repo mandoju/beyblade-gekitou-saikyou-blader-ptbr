@@ -59,6 +59,16 @@ python3 check.py           # junta os lotes e valida
 - Tabela de lançadores `0x122328` (0x18 bytes por entrada); nome copiado com limite de 12 por `0x0802E1EC`.
 - Personagens: tabela `0x131C14` (nome, nome completo, hiragana).
 
+### Textos completos do port de PC (`traducao/port_completo.tsv`)
+
+Só para o port de PC (decompilação, `PORT_LINGUA=ptbr sh port/compilar_sdl.sh`); a ROM e o
+`check.py` não usam este arquivo. Colunas: `id` (o mesmo das `lotes_sistema`), `completo` (o texto
+sem abreviar), `copia` (1 = string copiada para a RAM, como os nomes de bey do save: o port acha
+pelo conteúdo) e `onde` (anotação). Regras do port: as janelas foram alargadas, mas continuam nos
+240x160; golpes até 17 letras (16 na tela Personagem), nome de bey até 2 × 10 letras, instrução do
+Custom 17, ajuda do lançador 11, descrição do Catálogo continua com 17 por linha. Não mexer na
+coluna `portugues` das lotes por causa do port: a ROM continua com as abreviações.
+
 ## Gráficos (pacote 0, compressão "ECD")
 
 - ECD = cabeçalho 16 bytes (`ECD`, flag, n_cru, tam_payload, tam_saída, big-endian) + LZSS
