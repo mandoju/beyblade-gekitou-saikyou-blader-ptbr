@@ -7,6 +7,11 @@ Uso como módulo:
     e.apertar('A', segura=4, depois=30)
     e.tela()                    # lista de pixels RGB (240x160)
     e.salvar_png('x.png')
+
+BIOS de verdade (opcional): com a variável de ambiente GBA_BIOS apontando para um gba_bios.bin
+(ou o argumento bios=), o núcleo roda a BIOS do GBA em vez da BIOS HLE dele (as SWI passam a
+executar o código da BIOS). GBA_BIOS_PULAR=0 mostra a abertura da BIOS no boot (padrão: pula,
+como sem BIOS). Sem GBA_BIOS nada muda.
 """
 import ctypes as C
 import os
@@ -36,13 +41,33 @@ class MemMap(C.Structure):
     _fields_ = [('descriptors', C.POINTER(MemDesc)), ('num', C.c_uint)]
 
 
+class Var(C.Structure):
+    _fields_ = [('key', C.c_char_p), ('value', C.c_char_p)]
+
+
 class Emu:
-    def __init__(self, core, rom, pasta_sistema=None):
+    def __init__(self, core, rom, pasta_sistema=None, bios=None):
         self.lib = C.CDLL(core)
         self.apertados = set()
         self.quadro = None
         self.fmt = 0          # 0=0RGB1555, 1=XRGB8888, 2=RGB565
         self._dir = C.create_string_buffer((pasta_sistema or os.path.dirname(rom)).encode())
+        self._dir_sistema = self._dir
+        self._vars = {}
+        bios = bios if bios is not None else os.environ.get('GBA_BIOS')
+        self.bios = None
+        if bios:
+            # pasta de sistema só com o gba_bios.bin (os saves continuam na pasta de antes)
+            import tempfile
+            self.bios = os.path.abspath(os.path.expanduser(bios))
+            if not os.path.isfile(self.bios):
+                raise FileNotFoundError('GBA_BIOS: %s' % self.bios)
+            d = tempfile.mkdtemp(prefix='emu_bios_')
+            os.symlink(self.bios, os.path.join(d, 'gba_bios.bin'))
+            self._dir_sistema = C.create_string_buffer(d.encode())
+            pular = os.environ.get('GBA_BIOS_PULAR', '1') not in ('0', 'OFF', 'off')
+            self._vars = {b'mgba_use_bios': C.create_string_buffer(b'ON'),
+                          b'mgba_skip_bios': C.create_string_buffer(b'ON' if pular else b'OFF')}
 
         self.regioes = []     # (inicio, tamanho, ponteiro) da memória do GBA
 
@@ -58,9 +83,14 @@ class Emu:
                 self.fmt = C.cast(data, C.POINTER(C.c_int))[0]
                 return True
             if cmd in (9, 31):               # GET_SYSTEM_DIRECTORY / GET_SAVE_DIRECTORY
-                C.cast(data, C.POINTER(C.c_char_p))[0] = C.cast(self._dir, C.c_char_p).value
+                d = self._dir_sistema if cmd == 9 else self._dir
+                C.cast(data, C.POINTER(C.c_void_p))[0] = C.addressof(d)
                 return True
             if cmd == 15:                    # GET_VARIABLE
+                v = C.cast(data, C.POINTER(Var))[0]
+                if v.key in self._vars:
+                    C.cast(data, C.POINTER(C.c_void_p))[1] = C.addressof(self._vars[v.key])
+                    return True
                 return False
             if cmd == 27:                    # GET_LOG_INTERFACE
                 return False
